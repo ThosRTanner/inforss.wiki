@@ -1,41 +1,40 @@
 
-InfoRSS is already translated in
+InfoRSS is already translated into
 
-<ol>
-  <li><img src="http://inforss.mozdev.org/flags/us.png"> <img src="http://inforss.mozdev.org/flags/ca.png"> <img src="http://inforss.mozdev.org/flags/uk.png"> <img src="http://inforss.mozdev.org/flags/ie.png"> <img src="http://inforss.mozdev.org/flags/au.png"> English (en-US)</li>
-  <li><img src="http://inforss.mozdev.org/flags/se.png"> Swedish (sv-SE), thanks to Martin Bagge</li>
-  <li><img src="http://inforss.mozdev.org/flags/de.png"> <img src="http://inforss.mozdev.org/flags/at.png"> <img src="http://inforss.mozdev.org/flags/ch.png"> German (de-DE), thanks to Thomas</li>
-  <li><img src="http://inforss.mozdev.org/flags/fr.png"> <img src="http://inforss.mozdev.org/flags/be.png"> <img src="http://inforss.mozdev.org/flags/ca.png"> <img src="http://inforss.mozdev.org/flags/ch.png"> French (fr-FR)</li>
-  <li><img src="http://inforss.mozdev.org/flags/it.png"> <img src="http://inforss.mozdev.org/flags/ch.png"> Italian (it-IT), thanks to Fabio Giovagnoli and Luca Manganelli</li>
-  <li><img src="http://inforss.mozdev.org/flags/al.png"> Albanian (sq-AL), thanks to Florian Mishaxhi</li>
-  <li><img src="http://inforss.mozdev.org/flags/pt.png"> <img src="http://inforss.mozdev.org/flags/br.png"> Brazilian/portuguese (pt-BR) thanks to Rafael Lisboa</li>
-  <li><img src="http://inforss.mozdev.org/flags/nl.png"> <img src="http://inforss.mozdev.org/flags/be.png"> Dutch (nl-NL) thanks to Mijndert Storm</li>
-  <li><img src="http://inforss.mozdev.org/flags/es.png"> <img src="http://inforss.mozdev.org/flags/mx.png"> <img src="http://inforss.mozdev.org/flags/ar.png"> <img src="http://inforss.mozdev.org/flags/cl.png"> <img src="http://inforss.mozdev.org/flags/hn.png"> <img src="http://inforss.mozdev.org/flags/ec.png"> <img src="http://inforss.mozdev.org/flags/pe.png"> Spanish (es-ES) thanks to Andres Rusconi</li>
-  <li><img src="http://inforss.mozdev.org/flags/jp.png"> Japanese (ja-JP) thanks to Norah Marinkovic</li>
-  <li><img src="http://inforss.mozdev.org/flags/bg.png"> Bulgarian (bg-BG) thanks to Momchil Valkov</li>
-  <li><img src="http://inforss.mozdev.org/flags/dk.png"> Danish (da-DK) thanks to Henrik Dons Christensen</li>
-  <li><img src="http://inforss.mozdev.org/flags/tw.png"> Traditional Chinese (zh-TW) thanks to Joe Chiang</li>
-  <li><img src="http://inforss.mozdev.org/flags/cn.png"> Simplified Chinese (zh-CN) thanks to Joe Chiang</li>
-  <li><img src="http://inforss.mozdev.org/flags/cz.png"> Czech Republic (cs-CZ) thanks to Gillbert</li>
-  <li><img src="http://inforss.mozdev.org/flags/pl.png"> Polish (pl-PL) thanks to Rafal Szafran</li>
-  <li><img src="http://inforss.mozdev.org/flags/ru.png"> Russian (ru-RU) thanks to Igor N. Avtaev</li>
-  <li><img src="http://inforss.mozdev.org/flags/si.png"> Slovenian (si-SL) thanks to Danijel Rivec</li>
-  <li><img src="http://inforss.mozdev.org/flags/fi.png"> Finnish (fi-FI) thanks to Osku Kannusmaki</li>
-  <li><img src="http://inforss.mozdev.org/flags/hu.png"> Hungarian (hu-HU) thanks to Laszlo SOLOVA</li>
-  <li><img src="http://inforss.mozdev.org/flags/sr.png"> Serbian (sr-YU) thanks to Nenad V. Nikolic</li>
-  <li><img src="http://inforss.mozdev.org/flags/sk.png"> Slovak (sk-SK) thanks to Wladow</li>
-  <li><img src="http://inforss.mozdev.org/flags/kr.png"> Korea (ko-KR) thanks to Lee, Joon</li>
-  <li><img src="http://inforss.mozdev.org/flags/tr.png"> Turkish (tr-TR) thanks to Ilker Atamer</li>
-  <li><img src="http://inforss.mozdev.org/flags/gr.png"> Greek (el-GR) thanks to Sonickydon</li>
-  <li><img src="http://inforss.mozdev.org/flags/ua.png"> Ukrainian (uk-UA) thanks to Golyj</li>
-  <li><img src="http://inforss.mozdev.org/flags/ro.png"> Romania (ro-RO) thanks to pcfan</li>
-  <li><img src="http://inforss.mozdev.org/flags/eu.png"> Basque (eu-ES) thanks to Andoni Sagarna</li>
-  <li><img src="http://inforss.mozdev.org/flags/il.png"> Israel (he-IL) thanks to Uri Hartmann</li>
+1. <img src="http://inforss.mozdev.org/flags/us.png"> <img src="http://inforss.mozdev.org/flags/ca.png"> <img src="http://inforss.mozdev.org/flags/uk.png"> <img src="http://inforss.mozdev.org/flags/ie.png"> <img src="http://inforss.mozdev.org/flags/au.png"> English (en-US)
+1. <img src="http://inforss.mozdev.org/flags/se.png"> Swedish (sv-SE), thanks to Martin Bagge
+1. <img src="http://inforss.mozdev.org/flags/de.png"> <img src="http://inforss.mozdev.org/flags/at.png"> <img src="http://inforss.mozdev.org/flags/ch.png"> German (de-DE), thanks to Thomas
+1. <img src="http://inforss.mozdev.org/flags/fr.png"> <img src="http://inforss.mozdev.org/flags/be.png"> <img src="http://inforss.mozdev.org/flags/ca.png"> <img src="http://inforss.mozdev.org/flags/ch.png"> French (fr-FR)
+1. <img src="http://inforss.mozdev.org/flags/it.png"> <img src="http://inforss.mozdev.org/flags/ch.png"> Italian (it-IT), thanks to Fabio Giovagnoli and Luca Manganelli
+1. <img src="http://inforss.mozdev.org/flags/al.png"> Albanian (sq-AL), thanks to Florian Mishaxhi
+1. <img src="http://inforss.mozdev.org/flags/pt.png"> <img src="http://inforss.mozdev.org/flags/br.png"> Brazilian/portuguese (pt-BR) thanks to Rafael Lisboa
+1. <img src="http://inforss.mozdev.org/flags/nl.png"> <img src="http://inforss.mozdev.org/flags/be.png"> Dutch (nl-NL) thanks to Mijndert Storm
+1. <img src="http://inforss.mozdev.org/flags/es.png"> <img src="http://inforss.mozdev.org/flags/mx.png"> <img src="http://inforss.mozdev.org/flags/ar.png"> <img src="http://inforss.mozdev.org/flags/cl.png"> <img src="http://inforss.mozdev.org/flags/hn.png"> <img src="http://inforss.mozdev.org/flags/ec.png"> <img src="http://inforss.mozdev.org/flags/pe.png"> Spanish (es-ES) thanks to Andres Rusconi
+1. <img src="http://inforss.mozdev.org/flags/jp.png"> Japanese (ja-JP) thanks to Norah Marinkovic
+1. <img src="http://inforss.mozdev.org/flags/bg.png"> Bulgarian (bg-BG) thanks to Momchil Valkov
+1. <img src="http://inforss.mozdev.org/flags/dk.png"> Danish (da-DK) thanks to Henrik Dons Christensen
+1. <img src="http://inforss.mozdev.org/flags/tw.png"> Traditional Chinese (zh-TW) thanks to Joe Chiang
+1. <img src="http://inforss.mozdev.org/flags/cn.png"> Simplified Chinese (zh-CN) thanks to Joe Chiang
+1. <img src="http://inforss.mozdev.org/flags/cz.png"> Czech Republic (cs-CZ) thanks to Gillbert
+1. <img src="http://inforss.mozdev.org/flags/pl.png"> Polish (pl-PL) thanks to Rafal Szafran
+1. <img src="http://inforss.mozdev.org/flags/ru.png"> Russian (ru-RU) thanks to Igor N. Avtaev
+1. <img src="http://inforss.mozdev.org/flags/si.png"> Slovenian (si-SL) thanks to Danijel Rivec
+1. <img src="http://inforss.mozdev.org/flags/fi.png"> Finnish (fi-FI) thanks to Osku Kannusmaki
+1. <img src="http://inforss.mozdev.org/flags/hu.png"> Hungarian (hu-HU) thanks to Laszlo SOLOVA
+1. <img src="http://inforss.mozdev.org/flags/sr.png"> Serbian (sr-YU) thanks to Nenad V. Nikolic
+1. <img src="http://inforss.mozdev.org/flags/sk.png"> Slovak (sk-SK) thanks to Wladow
+1. <img src="http://inforss.mozdev.org/flags/kr.png"> Korea (ko-KR) thanks to Lee, Joon
+1. <img src="http://inforss.mozdev.org/flags/tr.png"> Turkish (tr-TR) thanks to Ilker Atamer
+1. <img src="http://inforss.mozdev.org/flags/gr.png"> Greek (el-GR) thanks to Sonickydon
+1. <img src="http://inforss.mozdev.org/flags/ua.png"> Ukrainian (uk-UA) thanks to Golyj
+1. <img src="http://inforss.mozdev.org/flags/ro.png"> Romania (ro-RO) thanks to pcfan
+1. <img src="http://inforss.mozdev.org/flags/eu.png"> Basque (eu-ES) thanks to Andoni Sagarna
+1. <img src="http://inforss.mozdev.org/flags/il.png"> Israel (he-IL) thanks to Uri Hartmann
 </ol>
 
 <br>Based on download stats, I need the following translation:
 <ol>
-  <li><img src="flags/ee.png"> Estonia</li>
+1. <img src="http://inforss.mozdev.org/flags/ee.png"> Estonia
 </ol><br>
 To have this extension translated in your language, it's very easy: just translate the following two files and send them to me using the <a href="http://www.mozdev.org/bugs/enter_bug.cgi?product=inforss" target="_blank">bug form</a>.
 And don't forget to add your foreign code (ie. it_IT, de_DE, ...).<br>
