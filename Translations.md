@@ -32,13 +32,14 @@ InfoRSS is already translated into
 1. <img src="http://inforss.mozdev.org/flags/ua.png"> Ukrainian (uk-UA) thanks to Golyj
 
 <br>Based on download stats, the following translations would be nice:
-- <img src="http://inforss.mozdev.org/flags/ee.png"> Estonia
+- <img src="http://inforss.mozdev.org/flags/ee.png"> Estonian (et-EE)
 <br>
 
 To translate this extension to your language, you need to do just a few things.
 
 1. Fork this repository.
 1. Create a new directory under `inforss/locale` with the appropriate locale ID.
+ 1. [This page ](https://msdn.microsoft.com/en-gb/library/ee825488%28v=cs.20%29.aspx) contains a useful table of locale IDs
 1. Copy the (3) files `contents.rdf`, `inforss.dtd` and `inforss.properties` from `inforss/locale/en-US` and edit each one appropriately. 
  1. For preference if you can't translate an entry, comment it out, rather than leaving it in English.
 1. Add the new locale and directory to `chrome.manifest` (please add your entry in alphabetical order of locale ID)
