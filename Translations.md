@@ -42,7 +42,7 @@ To translate this extension to your language, you need to do just a few things.
 1. Create a new directory under `inforss/locale` with the appropriate locale ID.
     - [This page ](https://msdn.microsoft.com/en-gb/library/ee825488%28v=cs.20%29.aspx) contains a useful table of locale IDs
 1. Copy the (3) files `contents.rdf`, `inforss.dtd` and `inforss.properties` from `inforss/locale/en-US` and edit each one appropriately. 
-    - For preference if you can't translate an entry, comment it out, rather than leaving it in English.
+    - For preference if you can't translate an entry, either remove it or comment it out, rather than leaving it in English.
 1. Add the new locale and directory to `chrome.manifest` (please add your entry in alphabetical order of locale ID)
 1. Add the description entry for your locale into `install.rdf` (again, please ensure your entry is placed in alphabetical order of local ID)
 1. Submit a pull request
