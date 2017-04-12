@@ -3,6 +3,7 @@ InfoRSS is already translated into
 
 1. <img src="http://inforss.mozdev.org/flags/al.png"> Albanian (sq-AL), thanks to Florian Mishaxhi
 1. <img src="http://inforss.mozdev.org/flags/eu.png"> Basque (eu-ES) thanks to Andoni Sagarna
+1. <img src="http://inforss.mozdev.org/flags/uk.png"> British English (en-GB)
 1. <img src="http://inforss.mozdev.org/flags/pt.png"> <img src="http://inforss.mozdev.org/flags/br.png"> Brazilian Portuguese (pt-BR) thanks to Rafael Lisboa
 1. <img src="http://inforss.mozdev.org/flags/bg.png"> Bulgarian (bg-BG) thanks to Momchil Valkov
 1. <img src="http://inforss.mozdev.org/flags/tw.png"> Chinese (Traditional) (zh-TW) thanks to Joe Chiang
@@ -10,7 +11,7 @@ InfoRSS is already translated into
 1. <img src="http://inforss.mozdev.org/flags/cz.png"> Czech (cs-CZ) thanks to Gillbert
 1. <img src="http://inforss.mozdev.org/flags/dk.png"> Danish (da-DK) thanks to Henrik Dons Christensen
 1. <img src="http://inforss.mozdev.org/flags/nl.png"> <img src="http://inforss.mozdev.org/flags/be.png"> Dutch (nl-NL) thanks to Mijndert Storm
-1. <img src="http://inforss.mozdev.org/flags/us.png"> <img src="http://inforss.mozdev.org/flags/ca.png"> <img src="http://inforss.mozdev.org/flags/uk.png"> <img src="http://inforss.mozdev.org/flags/ie.png"> <img src="http://inforss.mozdev.org/flags/au.png"> English (en-US)
+1. <img src="http://inforss.mozdev.org/flags/us.png"> <img src="http://inforss.mozdev.org/flags/ca.png"> <img src="http://inforss.mozdev.org/flags/ie.png"> <img src="http://inforss.mozdev.org/flags/au.png"> English (en-US)
 1. <img src="http://inforss.mozdev.org/flags/fi.png"> Finnish (fi-FI) thanks to Osku Kannusmaki
 1. <img src="http://inforss.mozdev.org/flags/fr.png"> <img src="http://inforss.mozdev.org/flags/be.png"> <img src="http://inforss.mozdev.org/flags/ca.png"> <img src="http://inforss.mozdev.org/flags/ch.png"> French (fr-FR)
 1. <img src="http://inforss.mozdev.org/flags/de.png"> <img src="http://inforss.mozdev.org/flags/at.png"> <img src="http://inforss.mozdev.org/flags/ch.png"> German (de-DE), thanks to Thomas von Deyen and Tobias Breyer
