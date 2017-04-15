@@ -31,7 +31,7 @@ Yes, when you open a new window in the browser, the known headlines from the mai
 Well, sadly, no. Mozilla in their infinite wisdom dropped the status bar and then they stopped the ability to add your own toolbar. I have some hopes of getting this to work again on Thunderbird and Firefox, though if they drop xul support at the end of 2017, basically, no
 
 === What is an html feed?
-A list of news from an HTML page (unlike RSS or Atom), extracted with an Regular Expression. Info on Regular Expression can be found here ***********
+A list of news from an HTML page (unlike RSS or Atom), extracted with a Regular Expression. Info on Regular Expression can be found http://www.regular-expressions.info/tutorial.html[here]
 
 === What is the cycling feature?
 If you set this feature to on, when an feed or a group of feed is selected, after a configurable number of minutes, the next feed or group is selected and become the current feed or group.
@@ -46,7 +46,7 @@ Yes, simply click on the speaker icon and a new tab will open with the podcast U
 All feeds that belong to a group are all fetched at the same time if cycling is not active, or one by one during a period of time that correspond to the cycling setting. A playlist group fetches its feeds according to the setting of the user: order and elapse for each feed.
 
 === Is there a live demo available?
-You can see a live demo here. *******************
+You can see a live demo http://inforss.mozdev.org/demo.html[here].
 
 === Is there any spyware or adware in the extension?
 This extension is completely free of adware or any other malware.
