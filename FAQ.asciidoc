@@ -65,11 +65,11 @@ Just click on the inforss icon in the status bar, a popup menu will show the lis
 === How can I change the background colour in the menu and in the status bar?
 Just select the extension in the list of installed extension (menu > tool > extension) and click on "option". Then, on the third page, you can choose the background colour.
 
-== How does group works?
-Go in the option dialog (menu - tool -extension - inforss - option), click on the "feed/group" tab, click on the "new group", type the name of the new group, and then, select your RSS with the checkbox. Then click on the "Apply" button.
+=== How do groups work?
+Go in the option dialogue (menu - tool -extension - inforss - option), click on the "feed/group" tab, click on the "new group", type the name of the new group, and then, select your RSS with the checkbox. Then click on the "Apply" button.
 
 === How can I see more titles?
-Go in the option dialog (menu - tool -extension - inforss - option), click on show title in sub-menu:on, and click on earth icon at the bottom of the screen. The menu should show you all your RSS with a sub-menu "wait for 3 seconds...". Wait for 3 seconds and all titles should be displayed. You can click on any of them to see it in a tab of your browser.
+Go in the option dialogue (menu - tool -extension - inforss - option), click on show title in sub-menu:on, and click on earth icon at the bottom of the screen. The menu should show you all your RSS with a sub-menu "wait for 3 seconds...". Wait for 3 seconds and all titles should be displayed. You can click on any of them to see it in a tab of your browser.
 
 === Can I control the size of the headlines area?
 If you locate the inforss area in the status bar, you can control the size if you are in the scrolling mode by dragging the grey spot beside the inforss icon. Otherwise, you can't.
@@ -135,8 +135,8 @@ It is in fact a little browser! It displays the main web page of the feed. You c
 === How can I report a bug?
 Create an issue on the link:../../issues[issue page]. You can keep track of it from there too.
 
-=== When I drop new RSS on the icon, nothing happens?
-Maybe the inforss repository is corrupted. Locate the inforss.xml file on your hard drive (in the default profile directory of Firefox) and delete it. Then restart Firefox, and try to drop another URL.
+=== I dropped a new feed URL on the icon, but nothing happened. Why not?
+Maybe the inforss repository is corrupted. Locate the inforss.xml file on your hard drive (in your browser profile directory) and delete it. Then restart the browser, and try to drop another URL.
 
 === The application does not display the news in the status bar?
 Go in the option dialog (menu - tool -extension - inforss - option), click on activity:on, and click on the "Apply" button.
@@ -180,7 +180,4 @@ The mouse event handling keeps changing from one version to another. In version 
 == Security concerns
 
 === Can I add RSS feed from secure url (SSL)?
-Yes, if the url starts with "HTTPS", you will be prompt to enter your user account and password.
-
-
-
+Yes, if the url starts with "HTTPS", you will be prompted to enter your user account and password.
