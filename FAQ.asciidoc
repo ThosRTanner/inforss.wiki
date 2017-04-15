@@ -133,7 +133,7 @@ It is in fact a little browser! It displays the main web page of the feed. You c
 
 
 === How can I report a bug?
-Create an issue on the link:..\..\issues[issue page]. You can keep track of it from there too.
+Create an issue on the link:../../issues[issue page]. You can keep track of it from there too.
 
 === When I drop new RSS on the icon, nothing happens?
 Maybe the inforss repository is corrupted. Locate the inforss.xml file on your hard drive (in the default profile directory of Firefox) and delete it. Then restart Firefox, and try to drop another URL.
