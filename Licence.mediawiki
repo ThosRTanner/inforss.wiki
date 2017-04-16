@@ -2,7 +2,7 @@ This program is under GPL licence.
 
 Source code files have this (with minor variations in the contributor block) included.
 
-<code>
+<pre>
 /* ***** BEGIN LICENSE BLOCK *****
  * Version: MPL 1.1/GPL 2.0/LGPL 2.1
  *
@@ -39,4 +39,4 @@ Source code files have this (with minor variations in the contributor block) inc
  * the terms of any one of the MPL, the GPL or the LGPL.
  *
  * ***** END LICENSE BLOCK ***** */
-</code>
+</pre>
