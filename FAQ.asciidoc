@@ -141,20 +141,15 @@ Maybe the inforss repository is corrupted. Locate the inforss.xml file on your h
 === The application does not display the news in the status bar?
 Go in the option dialog (menu - tool -extension - inforss - option), click on activity:on, and click on the "Apply" button.
 
-=== I have a "Your property file has a old version number" error popup when I start firefox. What happened?
-There is a problem is version 0.8.4 and prior with feed using non latin alphabet. These make the main repository (inforss.xml) corrupted. When you see this popup, your old inforss.xml file is rename inforss_xml.inerror and a new default inforss.xml is generated. From there, you can readd your feeds or manually get them from the backup file. This problem is fixed in 0.8.5 version, but you still have to recreate your repository.
-
-=== I have the version 0.8.4 and everything was fine. I have upgraded to the 0.8.6 and I have some popup error (like nsIUTF8ConverterService.convertStringToUTF8 ...) when I start firefox and I can't see my feeds any more?
-There is a difference in the encoding of the repository between the 0.8.4 and higher. In order to fix this problem, you can open the inforss.xml file in a text editor (maybe force the encoding to ISO-8859-1), verify that the file is ok in the editor, and saved it using a "UTF-8, no BOM" encoding. This should help. If not, you can quit firefox, delete the inforss.xml file, start firefox and recreate your feed. They will be correctly encoded with the 0.8.6 version.
-
 === Why doesn't infoRSS save the feed that I have added?
-Sometimes, there are some trouble with the current profile of Firefox; try to create a brand new profile to see if this fix the problem
+Sometimes, there are some trouble with the current profile; try to create a brand new profile to see if this fix the problem
 
 === Sometime, I get a "repository has no properties" error. What does that mean?
-This means that something went wrong when reading the repository. The best thing to do is to go to the option dialogue, turn on all debug setting, restart FF, note all error popups and contact the author; It could be very useful to locate the inforss.xml file on the hard drive and send it to the author. You can also delete the inforss.xml file and restart firefox.
+This means that something went wrong when reading the repository. The best thing to do is to go to the option dialogue, turn on all debug settings, restart, note all error popups and contact the author; It could be very useful to locate the inforss.xml file in your profile and send it to the author. You can also delete the inforss.xml file and restart.
 
 === The extension slows down my browser, what can I do?
 The two main reasons are 
+
 . scrolling eats a lot of CPU, especially at high scolling speed. Your can turn the scrolling off. 
 . the refresh time. If you have a lot of different feeds to monitor, all active at the same time (in a group), and all with a little refresh time, it could also eat the CPU when refreshing. Try to adjust the refresh time to a proper value. By default this value is set to 2 min. Try to avoid having all your feeds set to the same value.
 
@@ -165,16 +160,12 @@ Even if you see a mini browser, this browser is a tooltip, so when the mouse mov
 You have to validate with the "apply" or "ok" button any change in the option dialogue, including the "make current" action.
 
 === I'm having trouble with the repository, why does nothing nothing get saved?
-It seems that the extension must be installed by the user-user himself, not an admin user on behalf the user.
+It seems that the extension must be installed by the user themselves, not an admin user on behalf the user.
 
-=== Each time I quit and restart FF, why do I see old headlines that I have already read?
-You have to check if the purge delay (option dialogue) is not too small (ie. 1 day), or maybe the inforss.rdf is corrupted. In that case, just quit FF, delete the inforss.rdf file and restart FF.
+=== Each time I quit and restart, why do I see old headlines that I have already read?
+You have to check if the purge delay (option dialogue) is not too small (ie. 1 day), or maybe the inforss.rdf is corrupted. In that case, just quit, delete the inforss.rdf file and restart.
 
-=== Firefox does not want to start or seems to be hang after the install of the extension?
-Some users seems to experiment this problem. I'm not able to reproduce it, so it's quite hard to work on it, but I was told that if you manually edit the inforss.xml file (in the profile directory of Firefox) et delete all entries except the first TAG and the last TAG (only 3 lines left), it fixes the problem.
-UPDATE: The version inforss 1.0.1 should fix the problem.
-
-=== New version of Firefox (1.5.0.3 and upper) does not display the menu when I click on the main icon (earth)?
+=== New version of Firefox (1.5.0.3 and above) does not display the menu when I click on the main icon (earth)?
 The mouse event handling keeps changing from one version to another. In version inforss 1.1 a new option has been added in the advanced/main menu section. try the value 0 or -1.
 
 == Security concerns
