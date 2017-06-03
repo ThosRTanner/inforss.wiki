@@ -10,16 +10,16 @@ infoRSS is a lightweight RSS reader. This extension take a minimum of space in t
 infoRSS installs a small icon (looks like an earth) in the status bar. The headlines are displayed beside this icon.
 
 === How often is a feed refreshed?
-By default, every 30 minutes, but this can be customized by the user. Select the feed in the infoRSS menu, right click on it (ctrl click on Mac), and then change the refresh delay for the feed, and click on Apply. You can also open the main option dialog to change the settings.
+By default, every 30 minutes, but this can be customized by the user. Select the feed in the infoRSS menu, right click on it (ctrl click on Mac), and then change the refresh time in the settings tab, and click on Apply. You can also open the main option dialog to change the settings.
 
 === How many headlines are displayed?
-By default, 3 news headlines are displayed, but this can be customized by the user. Select the feed in the infoRSS menu, right click on it (ctrl click on Mac), and then change the number of titles to display for the feed, and click on Apply. There is also a "default value" for newly created feeds. Each time you add a new feed in infoRSS, it will be created with the default value
+By default, 3 news headlines are displayed, but this can be customized by the user. Select the feed in the infoRSS menu, right click on it (ctrl click on Mac), and then change the number of titles in the settings tab, and click on Apply. There is also a "default value" for newly created feeds. Each time you add a new feed in infoRSS, it will be created with the default value
 
 === How many character per title are displayed?
-By default, the first 25 characters are displayed, but this can be customized by the user. Select the feed in the infoRSS menu, right click on it (ctrl click on Mac), and then change the number of characters to display for the feed, and click on Apply.
+By default, the first 25 characters are displayed, but this can be customized by the user. Select the feed in the infoRSS menu, right click on it (ctrl click on Mac), and then change the number of characters to display under the settings tab, and click on Apply.
 
 === How can I know that a new version is available?
-Subscribe at the RSS feed of InfoRSS (available at http://inforss.mozdev.org/inforss.xml), and add it to infoRSS. You will always see the new version... Otherwise you can consult this site (http://inforss.mozdev.org) or simply open the extension manager, select infoRSS and try to update it. The extension manager will never see the beta version.
+Open the extension manager, select infoRSS and try to update it. Otherwise, you can subscribe to the commit feed from this site.
 
 === Is InfoRSS available in foreign languages?
 So far, InfoRSS is available in English (en-US), Swedish (sv-SE), German (de-DE), French (fr-FR), Italian (it-IT), Albanian (sq-AL), Brazilian/portuguese (pt-BR), Dutch (nl-NL), Spanish (es-ES), Japanese (ja-JP), Bulgarian (bg-BG), Danish (da-DK), Traditional Chinese (zh-TW), Simplified Chinese (zh-CN), Czech Republic (cs-CZ), Polish (pl-PL), Russian (ru-RU), Slovenian (sl-SL), finnish (fi-FI), Hungarian (hg-HG). If you want to have it in your language, just follow the instructions in the link:../Translations[Translations] page. 
@@ -27,11 +27,11 @@ So far, InfoRSS is available in English (en-US), Swedish (sv-SE), German (de-DE)
 === If I open several windows in the browser, are they synchronized?
 Yes, when you open a new window in the browser, the known headlines from the main window are transferred in the new window. That is to say that viewed or banned headlines in the main window are considered as "viewed" or "banned" in the new window. When you click on an headline in one window, all window are synchronized and the headline bar is refreshed. When an headline is banned in one window, all open window are synchronized.
 
-=== Is this extension compatible with other Gecko product?
+=== Is this extension compatible with other Gecko products?
 Well, sadly, no. Mozilla in their infinite wisdom dropped the status bar and then they stopped the ability to add your own toolbar. I have some hopes of getting this to work again on Thunderbird and Firefox, though if they drop xul support at the end of 2017, basically, no
 
 === What is an html feed?
-A list of news from an HTML page (unlike RSS or Atom), extracted with a Regular Expression. Info on Regular Expression can be found http://www.regular-expressions.info/tutorial.html[here]
+A list of news from an HTML page (unlike RSS or Atom), extracted with a Regular Expression. Info on Regular Expressions can be found http://www.regular-expressions.info/tutorial.html[here]
 
 === What is the cycling feature?
 If you set this feature to on, when an feed or a group of feed is selected, after a configurable number of minutes, the next feed or group is selected and become the current feed or group.
@@ -54,7 +54,7 @@ This extension is completely free of adware or any other malware.
 == Usage
 
 === How do I add a new feed?
-Just select the text of the feed's URL (in the url bar, in the browser, in a separate editor, ...), then drag and drop it onto the inforss icon in the status bar. In case of success, a popup window will display the main information of the feed: title, url, description, ...
+Well, hopefully, there will be an RSS feed icon in the address bar. Just click on it and select "InfoRSS reloaded" as the provider (if you haven't already defaulted it!). Also, if the page has feeds, they will appear in the popup menu. Failing that, just select the text of the feed's URL (in the url bar, in the browser, in a separate editor, ...), then drag and drop it onto the inforss icon in the status bar. In case of success, a popup window will display the main information of the feed: title, url, description, ...
 
 === How do I remove a feed?
 Just click on the inforss icon in the status bar, a popup menu will show the list of all RSS feeds infoRSS handles. Then click on the feed you want to remove, and drag and drop it on the trash icon in the menu.
