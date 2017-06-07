@@ -1,4 +1,4 @@
-This program is under GPL licence.
+This program is issued under the Mozilla Public License
 
 Source code files have this (with minor variations in the contributor block) included.
 
