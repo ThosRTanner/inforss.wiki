@@ -80,8 +80,8 @@ You can use the menu > tool > extension > inforss > option menu item, or right-c
 === How can I set the scrolling mode?
 You can use the menu > tool > extension > inforss > option menu item, or right-click (ctrl-click for Mac user) on the headlines to toggle to scrolling mode.
 
-=== I miss one headline in the scrolling area, how can I see it quickly?
-If you hover the mouse on the headline area and your mouse device has a scroll wheel you can move it to move backward/forward the ticker. If your mouse drive support proportional speed, the faster you move the wheel, the faster the ticker moves.
+=== I missed one headline in the scrolling area, how can I see it quickly?
+If you hover the mouse on the headline area and your mouse device has a scroll wheel, you can move it to move the ticker backward and forward. If your mouse driver supports proportional speed, the faster you move the wheel, the faster the ticker moves.
 
 === How can I see the XML file of the RSS feed?
 Simply click on the inforss icon at the bottom of the screen, then, drag and drop an item of the menu (the title of the feed) onto the main browser window. Note: Do not do this if you have made inforss your default handler for feeds.
@@ -164,9 +164,6 @@ It seems that the extension must be installed by the user themselves, not an adm
 
 === Each time I quit and restart, why do I see old headlines that I have already read?
 You have to check if the purge delay (option dialogue) is not too small (ie. 1 day), or maybe the inforss.rdf is corrupted. In that case, just quit, delete the inforss.rdf file and restart.
-
-=== New version of Firefox (1.5.0.3 and above) does not display the menu when I click on the main icon (earth)?
-The mouse event handling keeps changing from one version to another. In version inforss 1.1 a new option has been added in the advanced/main menu section. try the value 0 or -1.
 
 == Security concerns
 
