@@ -1,3 +1,7 @@
+:toc:
+
+:toc-title:
+
 This page is very incomplete. I'm writing it as I go through the code
 
 # How to get the option window
