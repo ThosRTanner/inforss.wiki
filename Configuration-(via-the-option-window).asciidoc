@@ -13,9 +13,9 @@ You can do any of:
 * If you've dragged the inforss icon onto a toolbar from the 'customise toolbar' screen, you can click that icon.
 * Right click a feed from the popup - this opens the option window with the feed you picked displayed in the feed/group popup
 
-= Basic Tab
-== Feed/Group
-== General
+== Basic Tab
+=== Feed/Group
+=== General
 
 * InfoRSS activity: If set to off, this will hide all of the headline bar apart from the main icon. This might be of some use if the headlines are in the status bar.
 * Hide viewed headlines: If set to on, then once you have clicked on a headline, it will no longer display in the headline bar.
@@ -27,7 +27,7 @@ You can do any of:
 * Display full article: Control how the full article is displayed when you click on a headline.
 * CPU utilisation: Controls how friendly infoRSS when it is processing feed input. This basically provides a level of backoff between processing each item received from a feed.
 
-== Headlines area
+=== Headlines area
 * Location - Controls whether the headlines are in the status bar, in a toolbar at the top of the page, or in a toolbar at the bottom of the page
 * Collapse bar if no headline - If you have the headlines in the status bar, this will cause the headline area to shrink to fit the actual headlines.
 * Mouse wheel scrolling - if you use the mouse wheel, you can scroll your headlines forwards or backwards, by pixel (actually, the scrolling increment specified below), by pixels (10 times the scrolling increment) or by entire headlines. This is irrespective of whether you have scrolling enabled below.
@@ -48,13 +48,13 @@ You can do any of:
 ** ....
 
 
-== Headlines style
+=== Headlines style
 
-= Advanced Tab
-== Default values
-== Main menu
-== Repository
-== Synchronisation
-== Report
-== Debug
+== Advanced Tab
+=== Default values
+=== Main menu
+=== Repository
+=== Synchronisation
+=== Report
+=== Debug
 
