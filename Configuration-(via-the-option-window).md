@@ -32,7 +32,17 @@ You can do any of:
   * Increment - may be 1, 2 or 3. The number of pixels to scroll
   * Stop scrolling - if set, then scrolling will be suspended whilst the mouse is over a headline.
   * Direction - You can scroll left or right. 
-* Icons in the headline bar
+* Cycling feed/group
+  * Cycling delay
+  * Next feed/group
+  * Cycling within group
+* Icons in the headline bar - this allows you to select which of 14 optional icons appear in the headline bar after the headlines (placed to the right so they don't flap around!).
+  * "ban" - marks the headline as read without reading it
+  * < - go to the previous feed (???)
+  * = - pause scrolling
+  * > - go to the next feed
+  * ....
+
 
 ## Headlines style
 
