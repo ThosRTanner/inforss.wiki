@@ -24,14 +24,14 @@ You can do any of:
 * CPU utilisation: Controls how friendly infoRSS when it is processing feed input. This basically provides a level of backoff between processing each item received from a feed.
 
 ## Headlines area
-* Location
-* Collapse bar if no headline
-* Mouse wheel scrolling
-* Scrolling headlines
-  * Scrolling speed
-  * Increment
-  * Stop scrolling
-  * Direction
+* Location - Controls whether the headlines are in the status bar, in a toolbar at the top of the page, or in a toolbar at the bottom of the page
+* Collapse bar if no headline - If you have the headlines in the status bar, this will cause the headline area to shrink to fit the actual headlines.
+* Mouse wheel scrolling - if you use the mouse wheel, you can scroll your headlines forwards or backwards, by pixel (actually, the scrolling increment specified below), by pixels (10 times the scrolling increment) or by entire headlines. This is irrespective of whether you have scrolling enabled below.
+* Scrolling headlines - can be not scrolling (in which case you need to use the mouse wheel to see other headlines once the headline area is full up), scrolling, or fading between headlines (only really useful if you are displaying headlines in the status bar)
+  * Scrolling speed - a number from 1 to 30. 30 is fastest (and uses most resource). When fading between headlines, this controls the fade speed.
+  * Increment - may be 1, 2 or 3. The number of pixels to scroll
+  * Stop scrolling - if set, then scrolling will be suspended whilst the mouse is over a headline.
+  * Direction - You can scroll left or right. 
 * Icons in the headline bar
 
 ## Headlines style
