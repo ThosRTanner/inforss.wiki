@@ -1,6 +1,6 @@
 This page is very incomplete. I'm writing it as I go through the code
 
-# How to option the option page
+# How to get the option screen
 
 You can do any of:
 
