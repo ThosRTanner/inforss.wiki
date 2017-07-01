@@ -47,10 +47,19 @@ You can do any of:
 :imagesdir: https://github.com/ThosRTanner/inforss/blob/master/source/skin/classic
 
 ** image:closetab.png[] "ban" - marks the headline as read without reading it
-** < - go to the previous feed (???)
-** = - pause scrolling
-** > - go to the next feed
-** ....
+** image:arrow-lft-hov.gif[] - go to the previous feed (???)
+** image:pause.gif[] image:pausing.gif[] - pause scrolling
+** image:arrow-rit-hov.gif[] - go to the next feed
+** eye
+** manual refresh
+** lightning (hide old)
+** ? (hide viewed)
+** random
+** left/right
+** scroll / non scroll
+** manual sync
+** filter
+** home
 
 
 === Headlines style
