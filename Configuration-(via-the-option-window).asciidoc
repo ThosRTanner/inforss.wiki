@@ -37,10 +37,10 @@ You can do any of:
 ** Scrolling speed - a number from 1 to 30. 30 is fastest (and uses most resource). When fading between headlines, this controls the fade speed.
 ** Increment - may be 1, 2 or 3. The number of pixels to scroll
 ** Stop scrolling - if set, then scrolling will be suspended whilst the mouse is over a headline.
-** Direction - You can scroll left or right. 
-* Cycling feed/group
-** Cycling delay
-** Next feed/group
+** Direction - The headlines will scroll to the left or to the right.
+* Cycling feed/group. If this is set, inforss will cycle through all the configured feeds (? that are marked active on the status bar. Unclear).
+** Cycling delay. The delay between switching to the next feed.
+** Next feed/group. At the end of the delay, either switch to the next feed/group, or switch to a random feed/group.
 ** Cycling within group
 * Icons in the headline bar - this allows you to select which of 14 optional icons appear in the headline bar after the headlines (placed to the right so they don't flap around!).
 ** "ban" - marks the headline as read without reading it
