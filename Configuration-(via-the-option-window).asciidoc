@@ -43,7 +43,10 @@ You can do any of:
 ** Next feed/group - At the end of the delay, either switch to the next feed/group, or switch to a random feed/group.
 ** Cycling within group
 * Icons in the headline bar - this allows you to select which of 14 optional icons appear in the headline bar after the headlines (placed to the right so they don't flap around!).
-** "ban" - marks the headline as read without reading it
+
+:imagesdir: https://github.com/ThosRTanner/inforss/blob/master/source/skin/classic
+
+** image:closetab.png[] "ban" - marks the headline as read without reading it
 ** < - go to the previous feed (???)
 ** = - pause scrolling
 ** > - go to the next feed
