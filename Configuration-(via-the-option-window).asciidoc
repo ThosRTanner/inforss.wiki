@@ -46,12 +46,12 @@ You can do any of:
 
 :imagesdir: https://github.com/ThosRTanner/inforss/blob/master/source/skin/classic
 
-** image:closetab.png[] "ban" - marks the headline as read without reading it
-** image:arrow-lft-hov.gif[] - go to the previous feed (???)
-** image:pause.gif[] image:pausing.gif[] - pause scrolling
+** image:closetab.png[] - Marks all headlines as read
+** image:arrow-lft-hov.gif[] - go to the previous feed
+** image:pausing.gif[] pause scrolling (image:pause.gif[] on headline bar to resume scrolling)
 ** image:arrow-rit-hov.gif[] - go to the next feed
-** eye
-** manual refresh
+** image:eye.png[] - view all headlines in the current feed
+** image:refresh.png[] - manual refresh (???)
 ** lightning (hide old)
 ** ? (hide viewed)
 ** random
