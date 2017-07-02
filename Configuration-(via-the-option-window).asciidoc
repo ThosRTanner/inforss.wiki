@@ -42,24 +42,24 @@ You can do any of:
 ** Cycling delay - The delay between switching to the next feed.
 ** Next feed/group - At the end of the delay, either switch to the next feed/group, or switch to a random feed/group.
 ** Cycling within group
-* Icons in the headline bar - this allows you to select which of 14 optional icons appear in the headline bar after the headlines (placed to the right so they don't flap around!).
 
 :imagesdir: https://github.com/ThosRTanner/inforss/blob/master/source/skin/classic
 
+* Icons in the headline bar - this allows you to select which of 14 optional icons appear in the headline bar after the headlines (placed to the right so they don't flap around!).
 ** image:closetab.png[] - Marks all headlines as read
 ** image:arrow-lft-hov.gif[] - go to the previous feed
 ** image:pausing.gif[] pause scrolling (image:pause.gif[] on headline bar to resume scrolling)
 ** image:arrow-rit-hov.gif[] - go to the next feed
 ** image:eye.png[] - view all headlines in the current feed
 ** image:refresh.png[] - manual refresh (???)
-** lightning (hide old)
-** ? (hide viewed)
-** random
-** left/right
-** scroll / non scroll
-** manual sync
-** filter
-** home
+** image:hideold.png[] - hide "old" headlines (image:nohideold.png[] on headline bar to show old headlines)
+** image:hideviewed.png[] - hide viewed headlines (image:nohideviewed.png[] on headline bar to show viewed headlines)
+** image:shuffle.png[] - shuffle feeds (image:noshuffle.png[] on headline bar to disable shuffling)
+** left/right image:rtl.png[] image:ltr.png[]
+** scroll / non scroll image:scrolling.png[] image:noscrolling.png[]
+** manual sync image:synchronize.png[]
+** filter image:filter1.png[] image:filter2.png[]
+** image:home.png[] - open feed home page
 
 
 === Headlines style
