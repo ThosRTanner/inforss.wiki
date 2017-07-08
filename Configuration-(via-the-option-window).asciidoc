@@ -45,20 +45,20 @@ You can do any of:
 
 :imagesdir: https://github.com/ThosRTanner/inforss/blob/master/source/skin/classic
 
-* Icons in the headline bar - this allows you to select which of 14 optional icons appear in the headline bar after the headlines (placed to the right so they don't flap around!).
+* Icons in the headline bar - this allows you to select which of 14 optional icons appear in the headline bar after the headlines (placed to the right so they don't flap around!). A note: Some of these are toggles. You'll only see the first in the option screen, but they'll toggle state on the headline bar.
 ** image:closetab.png[] - Marks all headlines as read
 ** image:arrow-lft-hov.gif[] - go to the previous feed
-** image:pausing.gif[] pause scrolling (image:pause.gif[] on headline bar to resume scrolling)
+** image:pausing.gif[]  / image:pause.gif[] - pause/resume scrolling
 ** image:arrow-rit-hov.gif[] - go to the next feed
 ** image:eye.png[] - view all headlines in the current feed
 ** image:refresh.png[] - manual refresh (???)
-** image:hideold.png[] - hide "old" headlines (image:nohideold.png[] on headline bar to show old headlines)
-** image:hideviewed.png[] - hide viewed headlines (image:nohideviewed.png[] on headline bar to show viewed headlines)
-** image:shuffle.png[] - shuffle feeds (image:noshuffle.png[] on headline bar to disable shuffling)
-** left/right image:rtl.png[] image:ltr.png[]
-** scroll / non scroll image:scrolling.png[] image:noscrolling.png[]
-** manual sync image:synchronize.png[]
-** filter image:filter1.png[] image:filter2.png[]
+** image:hideold.png[] / image:nohideold.png[] - hide/view "old" headlines
+** image:hideviewed.png[] / image:nohideviewed.png[] - hide viewed headlines
+** image:shuffle.png[] / image:noshuffle.png[] - shuffle feeds when cycling (otherwise sequential)
+** image:rtl.png[] / image:ltr.png[]  - change scrolling direction to right to left / left to right
+** image:scrolling.png[] / image:noscrolling.png[] - enable / disable filtering
+** image:synchronize.png[] - manual synchronise (???)
+** filter image:filter1.png[] / image:filter2.png[] - Setup / disable quick filter
 ** image:home.png[] - open feed home page
 
 
