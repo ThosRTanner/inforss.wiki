@@ -45,7 +45,7 @@ You can do any of:
 
 :imagesdir: https://github.com/ThosRTanner/inforss/blob/master/source/skin/classic
 
-* Icons in the headline bar - this allows you to select which of 14 optional icons appear in the headline bar after the headlines (placed to the right so they don't flap around!). A note: Some of these are toggles. You'll only see the first in the option screen, but they'll toggle state on the headline bar.
+* Icons in the headline bar - this allows you to select which of 14 optional icons appear in the headline bar after the headlines (placed to the right so they don't flap around!). A note: Some of these are toggles. You'll only see the first in the option screen, but they'll toggle state on the headline bar (and display the current state of the toggle).
 ** image:closetab.png[] - Marks all headlines as read
 ** image:arrow-lft-hov.gif[] - go to the previous feed
 ** image:pausing.gif[]  / image:pause.gif[] - pause/resume scrolling
@@ -53,9 +53,9 @@ You can do any of:
 ** image:eye.png[] - view all headlines in the current feed
 ** image:refresh.png[] - manual refresh (???)
 ** image:hideold.png[] / image:nohideold.png[] - hide/view "old" headlines
-** image:hideviewed.png[] / image:nohideviewed.png[] - hide viewed headlines
+** image:hideviewed.png[] / image:nohideviewed.png[] - hide/view viewed headlines
 ** image:shuffle.png[] / image:noshuffle.png[] - shuffle feeds when cycling (otherwise sequential)
-** image:rtl.png[] / image:ltr.png[]  - change scrolling direction to right to left / left to right
+** image:rtl.png[] / image:ltr.png[]  - Shows current scrolling. Click to change
 ** image:scrolling.png[] / image:noscrolling.png[] - enable / disable filtering
 ** image:synchronize.png[] - manual synchronise (???)
 ** filter image:filter1.png[] / image:filter2.png[] - Setup / disable quick filter
