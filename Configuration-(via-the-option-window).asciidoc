@@ -66,9 +66,36 @@ You can do any of:
 
 == Advanced Tab
 === Default values
-=== Main menu
-=== Repository
-=== Synchronisation
-=== Report
-=== Debug
+Allows you to set the default values for a new feed, and then overwrite one or more existing feeds with the new defaults.
 
+=== Main menu
+The following items control the content of the popup menu when you click on the inforss icon
+* Include feeds of current page
+* Include feeds from bookmarks
+* Include clipboard content
+* Sorted titles
+* Include feed associated to a group
+* Display all headlines in submenu
+
+The following items control the appearance of the inforss icon
+* Synchronise
+* Flashing
+
+=== Repository
+Stuff
+
+=== Synchronisation
+Allows you to export or import the configuration and saved read headline information to an external server
+
+=== Report
+Shows the current state (where known) of all feeds
+Show a typical line
+Show a group
+What does the activity box do?
+
+=== Debug
+Allows some control over internal debug messages:
+
+* Display popup on screen - if enabled, then debug messages will cause a warning/error popup which has to be acknowledge. Not really advised
+* Message in the status bar - the debug message will appear in the status bar
+* Log error in console - debug message is logged to browser console along with the location.
