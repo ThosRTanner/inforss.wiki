@@ -56,9 +56,9 @@ You can do any of:
 ** image:hideviewed.png[] / image:nohideviewed.png[] - hide/view viewed headlines
 ** image:shuffle.png[] / image:noshuffle.png[] - shuffle feeds when cycling (otherwise sequential)
 ** image:rtl.png[] / image:ltr.png[]  - Shows current scrolling. Click to change
-** image:scrolling.png[] / image:noscrolling.png[] - enable / disable filtering
+** image:scrolling.png[] / image:noscrolling.png[] - enable / disable scrolling
 ** image:synchronize.png[] - manual synchronise (???)
-** filter image:filter1.png[] / image:filter2.png[] - Setup / disable quick filter
+** image:filter1.png[] / image:filter2.png[] - Disable / Set up quick filter
 ** image:home.png[] - open feed home page
 
 
