@@ -46,7 +46,7 @@ You can do any of:
 :imagesdir: https://github.com/ThosRTanner/inforss/blob/master/source/skin/classic
 
 * Icons in the headline bar - this allows you to select which of 14 optional icons appear in the headline bar after the headlines (placed to the right so they don't flap around!). A note: Some of the enable buttons are toggles. I've displayed both states here (though you only see the 1st in the option screen). On the headline bar, press the toggle to switch state. Unhelpfully, some of these toggles indicate the intended state, some indicate the current state, and the tooltips don't help much currently.
-** image:closetab.png[] - Marks all headlines as read
+** image:closetab.png[] - Marks all headlines as read (this might not do quite the same thing as clicking the same icon on the headline, which refers to it as 'banning' the headline)
 ** image:arrow-lft-hov.gif[] - go to the previous feed
 ** image:pausing.gif[]  / image:pause.gif[] - pause/resume scrolling
 ** image:arrow-rit-hov.gif[] - go to the next feed
