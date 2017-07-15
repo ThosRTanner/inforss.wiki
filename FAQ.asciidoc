@@ -39,8 +39,8 @@ If you set this feature to on, when an feed or a group of feed is selected, afte
 === Does infoRSS remember the read news after I close it?
 Yes, the extension uses a local history file to store the read date, the viewed flag, and the banned flag for each headline. The local history file is inforss.rdf
 
-=== Can I hear a podcast while I'm browsing?
-Yes, simply click on the speaker icon and a new tab will open with the podcast URL.
+=== Can I hear (or view) a podcast while browsing?
+Yes, you can either hold the mouse over the headline in which case the tooltip will pop up a mini browser and play the podcast, or you can click on the speaker (or film reel) icon and a new tab will open with the podcast URL.
 
 === What is the difference between a basic group and a playlist?
 All feeds that belong to a group are all fetched at the same time if cycling is not active, or one by one during a period of time that correspond to the cycling setting. A playlist group fetches its feeds according to the setting of the user: order and elapse for each feed.
@@ -118,15 +118,14 @@ link : $1
 
 Then, click on the "Test" button to test your Reg Exp. You can limit the parsing process to a portion of the html code with the "start" and "end" field (also Reg Exp). If you want to be helped when building your Reg Exp, locate and select the HTML code in the "source" tab, then click on the "Build" button. It will propose a good start for your Reg Exp.
 
-=== Some feeds have a podcast feature, can I listen to them?
-Yes. If you move the mouse over the headline bar, the tooltip will open a mini browser and you will be able to hear the podcast. An appropriate audio plugin must be installed - quicktime, or other...
+=== Some feeds have a podcast feature, can I listen to (or watch) them?
+Yes. If you move the mouse over the headline bar, the tooltip will open a mini browser and you will be able to see or hear the podcast. An appropriate plugin must be installed - quicktime, or other...
 
 === Can I read the news without clicking on the headline and opening a new tab?
 You can select this feature in the option dialogue. If you move the mouse over the headline bar, the tooltip will open a mini browser and you will be able to view the full article.
 
 === What is this little browser in the option dialogue?
 It is in fact a little browser! It displays the main web page of the feed. You can click on it to open it in a new browser tab.
-
 
 
 == Troubleshooting
