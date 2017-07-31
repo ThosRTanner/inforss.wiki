@@ -33,4 +33,4 @@ Stop Before
 
 Direction
 
-A note about the encoding: If the encoding is specified in the page header, it will be correctly automatically detecte. If however, the encoding is specified as an HTML meta tag, then it will fill in the box with the specified encoding, but you will need to set the encoding to manual and press the 'Get HTML' button to refresh the page with the new encoding. I know this is not ideal.
+A note about the encoding: If the encoding is specified in the page header, it will be correctly automatically detected and the value placed in the 'Encoding' box. If however, the encoding is specified as an HTML meta tag, then inforss will fill in the 'Encoding' box with the specified encoding, but you will need to set the encoding to manual and press the 'Get HTML' button to refresh the page with the new encoding. I know this is not ideal.
