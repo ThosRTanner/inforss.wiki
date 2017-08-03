@@ -29,19 +29,19 @@ Your regular expression is matched repeatedly through the HTML to generate all t
 
 The following boxes allow you to determine the components of the headline. You may use text and $1-$9 to specify matches from the regex or $# to indicate the headline number.
 
-Headline
+**Headline**: what gets displayed in the headline bar
 
-Body
+**Body**: The "body" of the article. Generally this is what is displayed as a tooltip.
 
-Published date
+**Published date**: Date of article publication. Please make sure this looks like a date Javascript can parse. If it doesn't, the test display will probably show null.
 
-Link
+**Link**: x
 
-Category
+**Category**: x
 
-Start After
+**Start After**: If you supply a regex here, then the all the text up to the point this matches will be discarded, before the main regex is matched.
 
-Stop Before
+**Stop Before**: If you supply a regex here, then the all the text from the point this matches will be discarded, before the main regex is matched.
 
-Direction
+**Direction**: If set to ascending, headlines will be remembered (and scrolled onto the headline bar) in the order in which they appeared on the page. If descending, then they will be added in reverse order.
 
