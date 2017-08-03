@@ -18,9 +18,10 @@ This has the following boxes:
 1. The HTML tab renders the page you are using as a feed.
 1. The Result tab shows the results of applying the regexes and the headlines you'll get
 
-Regular Expression 
-Fill in your regex in the rather odd 3 line box that only allows text in the middle line.
+**Regular Expression**: Fill in your regex in the rather odd 3 line box that only allows text in the middle line.
+
 [Test] - Runs your regular expression again the page, and switches to the Result tab to show the results
+
 [Build] - Select a part of the page in the text box, and click build. This will attempt to produce a regular expression to produce headlines.
 
 note: explain what the match expressions are.
@@ -35,9 +36,9 @@ The following boxes allow you to determine the components of the headline. You m
 
 **Published date**: Date of article publication. Please make sure this looks like a date Javascript can parse. If it doesn't, the test display will probably show null.
 
-**Link**: x
+**Link**: URL of the article to display when headline is clicked.
 
-**Category**: x
+**Category**: Category to use for filtering.
 
 **Start After**: If you supply a regex here, then the all the text up to the point this matches will be discarded, before the main regex is matched.
 
