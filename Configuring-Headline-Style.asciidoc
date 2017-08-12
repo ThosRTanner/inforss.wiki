@@ -1,0 +1,18 @@
+You can configure the way headlines are displayed in the headline area under Basic/Headlines style
+
+There are two sections
+
+== Headlines ==
+
+This sets the base style for all headlines on the headline bar.
+
+== Recent Headlines ==
+
+The **Headline Delay** box / slider is used to set the time in minutes after which a headline is no longer considered recent and reverts to the default colouring. Basically this is for how line a headline will be highlighted as new.
+
+**Style** has two tick boxes (currently) - italic will italicise the headline text, and bold will embolden the text somewhat.
+
+**Background Colour** can be 'default', 
+
+**Foreground Colour** can be 'auto' (which is white or black depending on the darkness of the background - do not select this if your background colour is 'default'), 'same as normal headline', or 'manual', where you can select the colour from the colour picker box.
+
