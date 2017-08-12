@@ -97,6 +97,7 @@ Allows you to set the default values for a new feed, and then overwrite one or m
 
 === Main menu
 The following items control the content of the popup menu when you click on the inforss icon
+
 * Include feeds of current page
 * Include feeds from bookmarks
 * Include clipboard content
@@ -105,6 +106,7 @@ The following items control the content of the popup menu when you click on the 
 * Display all headlines in submenu
 
 The following items control the appearance of the inforss icon
+
 * Synchronise
 * Flashing
 
@@ -116,8 +118,11 @@ Allows you to export or import the configuration and saved read headline informa
 
 === Report
 Shows the current state (where known) of all feeds
+
 Show a typical line
+
 Show a group
+
 What does the activity box do?
 
 === Debug
