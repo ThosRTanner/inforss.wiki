@@ -15,9 +15,24 @@ You can do any of:
 * If you've dragged the inforss icon onto a toolbar from the 'customise toolbar' screen, you can click that icon.
 * Right click a feed from the popup - this opens the option window with the feed you picked displayed in the feed/group popup
 
+:imagesdir: https://raw.github.com/wiki/ThosRTanner/inforss
+
 == Basic Tab
 === Feed/Group
+
+image:Basic Feed-Group feed.png[]
+
+image:Basic Feed-Group group.png[]
+
+image:Basic Feed-Group playlist.png[]
+
+image:Basic Feed-Group Filter.png[]
+
+image:Basic Feed-Group Settings.png[]
+
 === General
+
+image:Basic General.png[]
 
 * InfoRSS activity: If set to off, this will hide all of the headline bar apart from the main icon. This might be of some use if the headlines are in the status bar.
 * Hide viewed headlines: If set to on, then once you have clicked on a headline, it will no longer display in the headline bar.
@@ -30,6 +45,9 @@ You can do any of:
 * CPU utilisation: Controls how friendly infoRSS when it is processing feed input. This basically provides a level of backoff between processing each item received from a feed.
 
 === Headlines area
+
+image:Basic Headlines area.png[]
+
 * Location - Controls whether the headlines are in the status bar, in a toolbar at the top of the page, or in a toolbar at the bottom of the page
 * Collapse bar if no headline - If you have the headlines in the status bar, this will cause the headline area to shrink to fit the actual headlines.
 * Mouse wheel scrolling - if you use the mouse wheel, you can scroll your headlines forwards or backwards, by pixel (actually, the scrolling increment specified below), by pixels (10 times the scrolling increment) or by entire headlines. This is irrespective of whether you have scrolling enabled below.
@@ -61,8 +79,11 @@ You can do any of:
 ** image:filter1.png[] / image:filter2.png[] - Quick filter enabled / disabled. When you click this button, you will get a popup to setup and enable/disable the filter.
 ** image:home.png[] - open feed home page
 
+:imagesdir: https://raw.github.com/wiki/ThosRTanner/inforss
 
 === Headlines style
+
+image:Basic Headlines style.png[]
 
 There are two sections here
 
