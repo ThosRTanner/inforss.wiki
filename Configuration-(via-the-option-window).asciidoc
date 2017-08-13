@@ -91,37 +91,34 @@ There are two sections here, the first for the default display of a headline, an
 
 This sets the base style for all headlines on the headline bar.
 
-*Display favicons with headline* Tick to display the feeds icon (normally the sites favicon) with the headline
+* Display favicons with headline - Tick to display the feeds icon (normally the sites favicon) with the headline
 
-*Display enclosure icon with headline* Tick to display an icon indicating if the headline has a sound/video attached to it (e.g. podcasts). This icon can then 
+* Display enclosure icon with headline - Tick to display an icon indicating if the headline has a sound/video attached to it (e.g. podcasts). This icon can then 
 
-*Display banned icon with headline* Displays an 'x' icon with the headline. If you click this then the headline is discarded and marked in the feed to ensure it doesn't get redisplayed.
+* Display banned icon with headline - Tick to displays an 'x' icon with the headline. If you click this then the headline is discarded and marked in the feed to ensure it doesn't get redisplayed.
 
-*Font* Font in which to display headlines. Set to automatic for the current (system/theme selected) font.
+* Font - Font in which to display headlines. Set to automatic for the current (system/theme selected) font.
 
-*Font size* Err - size of the font. Sensible values for this are a bit unclear, though I find anything above 12pt is too large for the headline bar. Auto uses the current (system/theme) selected colour.
+* Font size - Err - size of the font. Sensible values for this are a bit unclear, though I find anything above 12pt is too large for the headline bar. Auto uses the current (system/theme) selected colour.
 
-*Foreground colour* Text colour. Default uses the current (system/theme) selected colour.
+* Foreground colour - Text colour. Default uses the current (system/theme) selected colour.
 
 ==== Recent Headlines ====
 
-The *Headline Delay* box / slider is used to set the time in minutes after which a headline is no longer considered recent and reverts to the default colouring. Basically this is for how line a headline will be highlighted as new.
+* Headline Delay - this box / slider is used to set the time in minutes after which a headline is no longer considered recent and reverts to the default colouring. Basically this is for how line a headline will be highlighted as new.
 
-*Style* has two tick boxes (currently)
+* Style - has two tick boxes (currently)
+** Italic will italicise the headline text
+** bold will embolden the text somewhat.
 
-* Italic will italicise the headline text
-* bold will embolden the text somewhat.
+* Background Colour - can be one of
+** 'default' (i.e. window background colour)
+** 'manual', where you can select the colour from the adjacent colour picker.
 
-*Background Colour* can be one of
-
-* 'default' (i.e. window background colour)
-* 'manual', where you can select the colour from the adjacent colour picker.
-
-*Foreground Colour* can be one of
-
-* 'auto' (which is white or black depending on the darkness of the background - do not select this if your background colour is 'default'),
-* 'same as normal headline' (not particularly advised if normal headlines are 'default' and you have a custom background)
-* 'manual', where you can select the colour from the adjacent colour picker.
+* Foreground Colour - can be one of
+** 'auto' (which is white or black depending on the darkness of the background - do not select this if your background colour is 'default'),
+** 'same as normal headline' (not particularly advised if normal headlines are 'default' and you have a custom background)
+** 'manual', where you can select the colour from the adjacent colour picker.
 
 
 == Advanced Tab
