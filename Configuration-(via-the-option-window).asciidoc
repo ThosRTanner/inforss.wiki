@@ -85,7 +85,7 @@ image:Basic Headlines area.png[]
 
 image:Basic Headlines style.png[]
 
-There are two sections here
+There are two sections here, the first for the default display of a headline, and then further customisation for recent headlines.
 
 ==== Headlines ====
 
