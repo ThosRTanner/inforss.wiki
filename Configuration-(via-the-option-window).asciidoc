@@ -19,14 +19,24 @@ You can do any of:
 
 == Basic Tab
 === Feed/Group
+==== General
+This displays slightly differently for feeds and groups:
 
 image:Basic Feed-Group feed.png[]
 
 image:Basic Feed-Group group.png[]
 
+groups contain a list of included feeds, which you can add/remove from the group, and also set up as playlists:
+
 image:Basic Feed-Group playlist.png[]
 
+==== Filter
+
 image:Basic Feed-Group Filter.png[]
+
+==== Settings
+
+Note that groups don't have settings - they use each individual feeds setting
 
 image:Basic Feed-Group Settings.png[]
 
