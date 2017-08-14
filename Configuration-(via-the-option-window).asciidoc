@@ -97,11 +97,11 @@ This sets the base style for all headlines on the headline bar.
 
 * Display banned icon with headline - Tick to displays an 'x' icon with the headline. If you click this then the headline is discarded and marked in the feed to ensure it doesn't get redisplayed.
 
-* Font - Font in which to display headlines. Set to automatic for the current (system/theme selected) font.
+* Font - Font in which to display headlines. Set to automatic for the current (system/theme selected/persona) font.
 
-* Font size - Err - size of the font. Sensible values for this are a bit unclear, though I find anything above 12pt is too large for the headline bar. Auto uses the current (system/theme) selected colour.
+* Font size - Err - size of the font. Sensible values for this are a bit unclear, though I find anything above 12pt is too large for the headline bar. Auto uses the current (system/theme/persona) selected size.
 
-* Foreground colour - Text colour. Default uses the current (system/theme) selected colour.
+* Foreground colour - Text colour. Default uses the current (system/theme/persona) selected colour.
 
 ==== Recent Headlines ====
 
