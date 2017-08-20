@@ -47,7 +47,7 @@ image:Basic General.png[]
 * InfoRSS activity: If set to off, this will hide all of the headline bar apart from the main icon. This might be of some use if the headlines are in the status bar.
 * Hide viewed headlines: If set to on, then once you have clicked on a headline, it will no longer display in the headline bar.
 * Hide old headlines: If set to on, then headlines that haven't been clicked on will eventually no longer display in the headline bar.
-* Use local history to hide read headlines: If set to on, then infoRSS will remember all headlines on which you've clicked, in order to not redisplay them when firefox gets restarted.
+* Use local history to hide read headlines: If set to on, then infoRSS will remember all headlines which it has displayed, so that it won't redisplay ones on which you've clicked.
 * Popup message with new headline: When a new headline is found, a little toast is displayed in the bottom right corner of the screen
 * Play sound with new headline: When a new headline is found, a sound is played
 * Tooltip on headlines: Select one of the options to control what is displayed in the tooltip when you mouse over a headline. Note that although 'full article' displays a mini browser with the whole page, you can't actually do anything in there, as it's a tooltip
