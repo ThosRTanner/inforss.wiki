@@ -88,7 +88,7 @@ image:Basic Headlines area.png[]
 ** image:rtl.png[] / image:ltr.png[] - Current scrolling direction. Click to change
 ** image:scrolling.png[] / image:noscrolling.png[] - Disable / enable scrolling
 ** image:synchronize.png[] - manual synchronise (???)
-** image:filter1.png[] / image:filter2.png[] - Quick filter enabled / disabled. When you click this button, you will get a popup to setup and enable/disable the filter.
+** image:filter.png[] / image:nofilter.png[] - Quick filter enabled / disabled. When you click this button, you will get a popup to setup and enable/disable the filter.
 ** image:home.png[] - open feed home page
 
 :imagesdir: https://raw.github.com/wiki/ThosRTanner/inforss
