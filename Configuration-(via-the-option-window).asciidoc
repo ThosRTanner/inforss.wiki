@@ -60,7 +60,7 @@ image:Basic General.png[]
 
 image:Basic Headlines area.png[]
 
-* Location - Controls whether the headlines are in the status bar, in a toolbar at the top of the page, or at the bottom of the page. If the toolbar is at the top of the page, you can hide it in the same way you can hide other toolbars.
+* Location - Controls whether the headlines are in the status bar, in a toolbar at the top of the browser window, or at the bottom of the window. If the headline bar is at the top of the browser window, you can hide it in the same way you can hide other toolbars.
 * Collapse bar if no headline - If you have the headlines in the status bar, this will cause the headline area to shrink to fit the actual headlines, otherwise it has no effect
 * Mouse wheel scrolling - if you use the mouse wheel, you can scroll your headlines forwards or backwards, by pixel (actually, the scrolling increment specified below), by pixels (10 times the scrolling increment) or by entire headlines. This is irrespective of whether you have scrolling enabled below.
 * Scrolling headlines - can be not scrolling (in which case you need to use the mouse wheel to see other headlines once the headline area is full up), scrolling, or fading between headlines (only really useful if you are displaying headlines in the status bar)
