@@ -1,6 +1,6 @@
 You can set up inforss to generate a headline feed from an HTML page. When you do this, inforss will load the HTML page up at the specified frequency, and parse it with the regexes you supply to create headlines.
 
-A note: Please read the documentation on javascript regexes - it's both important, and helpful.
+A note: Please read the documentation on javascript regexes - it's both important, and helpful. It is also helpful to remember that this: `[\s\S]*?` is a really useful snippet for matching an arbitrary string of characters *including* newlines
 
 When you go to an HTML feed in the options screen, you'll notice an 'HTML parser' button. Click this to pop up the (modal) dialogue that allows you to configure the feed.
 
