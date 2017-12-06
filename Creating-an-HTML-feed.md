@@ -6,7 +6,7 @@ When you go to an HTML feed in the options screen, you'll notice an 'HTML parser
 
 This has the following boxes:
 
-**URL**: This contains the url of the page you wish to scan for headlines. You an change this from here if you wish.
+**URL**: This contains the url of the page you wish to scan for headlines. You can change this from here if you wish.
 
 **Encoding detector**: Set to auto to use whatever is specified in the response headers supplied by the server, or manual to specify an encoding yourself. If you haven't set this to manual, inforss will scan the page for an equivalent http metadata tag and put that in the box. You may then set the encoding to manual and refetch the page. I did consider making this automatic but fetching the page as an html page and deducing the encoding from that can take a considerable amount of time.
 
