@@ -43,7 +43,8 @@ Yes, the extension uses a local history file to store the read date, the viewed 
 Yes, you can either hold the mouse over the headline in which case the tooltip will pop up a mini browser and play the podcast, or you can click on the speaker (or film reel) icon and a new tab will open with the podcast URL.
 
 === What is the difference between a basic group and a playlist?
-All feeds that belong to a group are all fetched at the same time if cycling is not active, or one by one during a period of time that correspond to the cycling setting. A playlist group fetches its feeds according to the setting of the user: order and elapse for each feed.
+All feeds that belong to a group are all fetched at the same time if cycling is not active[1], or one by one during a period of time that correspond to the cycling setting. A playlist group fetches its feeds according to the setting of the user: order and elapse for each feed.
+[1] This is not actually true. All feeds are fetched at 30 second intervals, and then according to the refresh time. This section needs rewriting a bit.
 
 === Is there a live demo available?
 You can see a live demo http://inforss.mozdev.org/demo.html[here].
@@ -69,7 +70,7 @@ Just select the extension in the list of installed extension (menu > tool > exte
 Go in the option dialogue (menu - tool -extension - inforss - option), click on the "feed/group" tab, click on the "new group", type the name of the new group, and then, select your RSS with the checkbox. Then click on the "Apply" button.
 
 === How can I see more titles?
-Go in the option dialogue (menu - tool -extension - inforss - option), click on show title in sub-menu:on, and click on earth icon at the bottom of the screen. The menu should show you all your RSS with a sub-menu "wait for 3 seconds...". Wait for 3 seconds and all titles should be displayed. You can click on any of them to see it in a tab of your browser.
+Go in the option dialogue (menu - tool -extension - inforss - option), click on show title in sub-menu:on, and click on earth icon at the bottom of the screen. The menu should show you all your RSS with a sub-menu "wait for 3 seconds...". Wait for 3 seconds and all titles (up to 20) should be displayed. You can click on any of them to see it in a tab of your browser.
 
 === Can I control the size of the headlines area?
 If you locate the inforss area in the status bar, you can control the size if you are in the scrolling mode by dragging the grey spot beside the inforss icon. Otherwise, you can't.
@@ -96,7 +97,7 @@ This is a full text filter on the headline title that allow the user to quickly 
 Yes, you can use the import button in the repository section of the advanced tab of the option dialogue. The format must be OPML
 
 === Can I export feeds to another RSS aggregator?
-Yes, you can use the export button in the repository section of the advanced tab of the option dialogue. The format must be OPML
+Yes, you can use the export button in the repository section of the advanced tab of the option dialogue. This will export your list of feeds to a file in OPML format.
 
 === Can I easily add a feed to the current active group?
 Yes, open the menu with all the feed, and drag and drop a feed onto the headline bar (which should contains the feed from the active group)
