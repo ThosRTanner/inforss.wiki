@@ -68,7 +68,7 @@ image:Basic Headlines area.png[]
 ** Increment - may be 1, 2 or 3. The number of pixels to scroll
 ** Stop scrolling - if set, then scrolling will be suspended whilst the mouse pointer is on a headline.
 ** Direction - The headlines will scroll to the left or to the right.
-* Cycling feed/group - If this is set, inforss will cycle through all the configured feeds (? that are marked active on the advanced/report page. Unclear). As each feed is selected, it will display the headlines of that feed (for the configured period), then move on to the next feed.
+* Cycling feed/group - If this is set, inforss will cycle through all the configured feeds that are marked active. As each feed is selected, it will display the headlines of that feed (for the configured period), then move on to the next feed.
 ** Cycling delay - The delay between switching to the next feed.
 ** Next feed/group - At the end of the delay, either switch to the next feed/group, or switch to a random feed/group.
 ** Cycling within group
@@ -165,7 +165,7 @@ Show a typical line
 
 Show a group
 
-What does the activity box do?
+What does the activity box do? Apparently it's a way of enabling/disabling the feed. Probably wrong word.
 
 === Debug
 Allows some control over internal debug messages:
