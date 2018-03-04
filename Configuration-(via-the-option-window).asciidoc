@@ -81,7 +81,7 @@ image:Basic Headlines area.png[]
 ** image:pausing.png[]  / image:pause.png[] - pause/resume scrolling
 ** image:arrow-rit-hov.gif[] - go to the next feed
 ** image:eye.png[] - view all headlines in the current feed
-** image:refresh.png[] - manual refresh (???)
+** image:refresh.png[] - manual refresh. Causes the next fetch  of the feed (or any feeds in group) to not use the browser cache to fetch the html
 ** image:hideold.png[] / image:nohideold.png[] - hide/view "old" headlines
 ** image:hideviewed.png[] / image:nohideviewed.png[] - hide/view viewed headlines
 ** image:shuffle.png[] / image:noshuffle.png[] - shuffle feeds when cycling (otherwise sequential)
