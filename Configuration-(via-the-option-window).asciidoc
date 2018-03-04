@@ -26,7 +26,7 @@ image:Basic Feed-Group feed.png[]
 
 image:Basic Feed-Group group.png[]
 
-groups contain a list of included feeds, which you can add/remove from the group, and also set up as playlists:
+Groups contain a list of included feeds, which you can add/remove from the group, and also set up as playlists:
 
 image:Basic Feed-Group playlist.png[]
 
