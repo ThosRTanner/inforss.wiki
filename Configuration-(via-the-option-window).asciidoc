@@ -73,25 +73,8 @@ image:Basic Headlines area.png[]
 ** Next feed/group - At the end of the delay, either switch to the next feed/group, or switch to a random feed/group.
 ** Cycling within group
 
-:imagesdir: https://github.com/ThosRTanner/inforss/blob/master/source/skin/classic
-
-* Icons in the headline bar - this allows you to select which of 14 optional icons appear in the headline bar after the headlines (placed to the right so they don't flap around!). A note: Some of the enable buttons are toggles. I've displayed both states here (though you only see the 1st in the option screen). On the headline bar, press the toggle to switch state. Unhelpfully, some of these toggles indicate the intended state, some indicate the current state, and the tooltips don't help much currently.
-** image:closetab.png[] - Marks all headlines as read (this might not do quite the same thing as clicking the same icon on the headline, which refers to it as 'banning' the headline)
-** image:arrow-lft-hov.gif[] - go to the previous feed
-** image:pausing.png[]  / image:pause.png[] - pause/resume scrolling
-** image:arrow-rit-hov.gif[] - go to the next feed
-** image:eye.png[] - view all headlines in the current feed
-** image:refresh.png[] - manual refresh. Causes the next fetch  of the feed (or any feeds in group) to not use the browser cache to fetch the html
-** image:hideold.png[] / image:nohideold.png[] - hide/view "old" headlines
-** image:hideviewed.png[] / image:nohideviewed.png[] - hide/view viewed headlines
-** image:shuffle.png[] / image:noshuffle.png[] - shuffle feeds when cycling (otherwise sequential)
-** image:rtl.png[] / image:ltr.png[] - Current scrolling direction. Click to change
-** image:scrolling.png[] / image:noscrolling.png[] - Disable / enable scrolling
-** image:synchronize.png[] - manual synchronise (???)
-** image:filter.png[] / image:nofilter.png[] - Quick filter enabled / disabled. When you click this button, you will get a popup to setup and enable/disable the filter.
-** image:home.png[] - open feed home page
-
-:imagesdir: https://raw.github.com/wiki/ThosRTanner/inforss
+See https://github.com/ThosRTanner/inforss/wiki/Cycling-feeds[here] for more about cycling.
+* Icons in the headline bar - this allows you to select which control icons appear in the headline bar after the headlines (placed to the right so they don't flap around!). See https://github.com/ThosRTanner/inforss/wiki/The-headline-area[here] for further details.
 
 === Headlines style
 
