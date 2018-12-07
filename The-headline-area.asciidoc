@@ -18,17 +18,26 @@ The headline area (aka headline bar) consists of 3 parts
 
 ## Feed icon
 
+This displays a tooltip showing the number of headlines for the current feed. If you click on it it produces a menu allowing you to select a new feed.
+
+### Feed menu
+
+* drag and drop to trash
+* drag and drop to headline bar
+* hover over feed
+
 ## Headline area
 
 You can do the following on any displayed headline:
 
-click on the headline text or icon - displays the page in a tab and marks the headline as read
-click on the enclosure (loudspeaker) icon - opens the video/audio enclosure in a tab
-click on the x button - marks the headline as banned
+* left click:
+** the headline text or icon - displays the page in a tab and marks the headline as read
+** the enclosure (loudspeaker) icon - opens the video/audio enclosure in a tab
+** the x button - marks the headline as banned
 
-middle click or shift click - copies the url to the clipboard
+* middle click or shift click - copies the url to the clipboard
 
-right click or ctrl click - marks the headline as banned
+* right click or ctrl click - marks the headline as banned
 
 ## Buttons
 
