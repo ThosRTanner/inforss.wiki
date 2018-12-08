@@ -32,14 +32,14 @@ You can do the following on any displayed headline:
 
 * left click:
 ** the headline text or icon - displays the page in a tab and marks the headline as read
-** the enclosure (loudspeaker) icon - opens the video/audio enclosure in a tab
+** the enclosure (film reel or loudspeaker) icon - opens the video/audio enclosure in a tab
 ** the x button - marks the headline as banned
 
 * middle click or shift click - copies the url to the clipboard
 
 * right click or ctrl click - marks the headline as banned
 
-If you hover over a headline which is from a podcast service, unless you have selected to display the full article as a tooltip, the audio or video from the podcast will be played (if enabled) as well as showing the normal tooltip.
+If you hover over a headline with a video/audio enclosure, the enclosure will be played (if enabled) along with showing the tooltip, unless you have selected to display the full article as a tooltip.
 
 ## Buttons
 
