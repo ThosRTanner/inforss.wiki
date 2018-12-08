@@ -39,6 +39,8 @@ You can do the following on any displayed headline:
 
 * right click or ctrl click - marks the headline as banned
 
+If you hover over a headline which is from a podcast service, unless you have selected to display the full article as a tooltip, the audio or video from the podcast will be played (if enabled) as well as showing the normal tooltip.
+
 ## Buttons
 
 :imagesdir: https://github.com/ThosRTanner/inforss/blob/master/source/skin/classic
