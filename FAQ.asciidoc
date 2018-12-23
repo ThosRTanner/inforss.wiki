@@ -26,7 +26,6 @@ So far, InfoRSS is available in English (en-US), Swedish (sv-SE), German (de-DE)
 
 === If I open several windows in the browser, are they synchronized?
 Yes, when you open a new window in the browser, the known headlines from the main window are transferred in the new window. That is to say that viewed or banned headlines in the main window are considered as "viewed" or "banned" in the new window. When you click on an headline in one window, all window are synchronized and the headline bar is refreshed. When an headline is banned in one window, all open window are synchronized.
-* Note: I am not sure how true the thing is about clicking. 
 
 === Is this extension compatible with other Gecko products?
 Well, sadly, no. Mozilla in their infinite wisdom dropped the status bar and then they stopped the ability to add your own toolbar. I have some hopes of getting this to work again on Thunderbird and Firefox, though if they drop xul support at the end of 2017, basically, no
