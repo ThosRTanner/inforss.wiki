@@ -62,18 +62,20 @@ image:Basic Headlines area.png[]
 
 * Location - Controls whether the headlines are in the status bar, in a toolbar at the top of the browser window, or at the bottom of the window. If the headline bar is at the top of the browser window, you can hide it in the same way you can hide other toolbars.
 * Collapse bar if no headline - If you have the headlines in the status bar, this will cause the headline area to shrink to fit the actual headlines, otherwise it has no effect
+
 * Mouse wheel scrolling - if you use the mouse wheel, you can scroll your headlines forwards or backwards, by pixel (actually, the scrolling increment specified below), by pixels (10 times the scrolling increment) or by entire headlines. This is irrespective of whether you have scrolling enabled below.
+
 * Scrolling headlines - can be not scrolling (in which case you need to use the mouse wheel to see other headlines once the headline area is full up), scrolling, or fading between headlines (only really useful if you are displaying headlines in the status bar)
 ** Scrolling speed - a number from 1 to 30. 30 is fastest (and uses most resource). When fading between headlines, this controls the fade speed.
 ** Increment - may be 1, 2 or 3. The number of pixels to scroll
 ** Stop scrolling - if set, then scrolling will be suspended whilst the mouse pointer is on a headline.
 ** Direction - The headlines will scroll to the left or to the right.
-* Cycling feed/group - If this is set, inforss will cycle through all the configured feeds that are marked active. As each feed is selected, it will display the headlines of that feed (for the configured period), then move on to the next feed.
+
+* Cycling feed/group - If this is set, inforss will cycle through all the configured feeds that are marked active. As each feed is selected, it will display the headlines of that feed (for the configured period), then move on to the next feed. See https://github.com/ThosRTanner/inforss/wiki/Cycling-feeds[here] for more about cycling.
 ** Cycling delay - The delay between switching to the next feed.
 ** Next feed/group - At the end of the delay, either switch to the next feed/group, or switch to a random feed/group.
 ** Cycling within group
 
-See https://github.com/ThosRTanner/inforss/wiki/Cycling-feeds[here] for more about cycling.
 * Icons in the headline bar - this allows you to select which control icons appear in the headline bar after the headlines (placed to the right so they don't flap around!). See https://github.com/ThosRTanner/inforss/wiki/The-headline-area[here] for further details.
 
 === Headlines style
