@@ -4,6 +4,8 @@
 
 :numbered:
 
+:imagesdir: https://github.com/ThosRTanner/inforss/blob/master/source/skin/classic
+
 Some documentation abut the headline area and what you can click
 
 As of the next version, when you resize the headline area in the status bar, it will get saved over browser restarts.
@@ -32,8 +34,8 @@ You can do the following on any displayed headline:
 
 * left click:
 ** the headline text or icon - displays the page in a tab and marks the headline as viewed
-** the enclosure (film reel or loudspeaker) icon - opens the video/audio enclosure in a tab
-** the x button - marks the headline as read (note that it does not mark the headline as viewed, so it will not reappear if you enable the display of viewed headlines).
+** the enclosure icon (image:speaker.png[] for audio or image:movie.png[] for video) - opens the enclosure in a tab
+** the image:closetab.png[] button - marks the headline as read (note that it does not mark the headline as viewed, so it will not reappear if you enable the display of viewed headlines).
 
 * middle click or shift click - copies the url to the clipboard
 
@@ -42,8 +44,6 @@ You can do the following on any displayed headline:
 If you hover over a headline with a video/audio enclosure, the enclosure will be played (if enabled) along with showing the tooltip, unless you have selected to display the full article as a tooltip.
 
 ## Buttons
-
-:imagesdir: https://github.com/ThosRTanner/inforss/blob/master/source/skin/classic
 
 You may configure which of these appear from the Basic/Headlines area of the options window.
 
