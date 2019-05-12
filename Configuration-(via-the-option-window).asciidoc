@@ -42,6 +42,16 @@ image:Basic Feed-Group Settings.png[]
 
 Please note that if you want to save podcasts, you must specify 'Use local history' in the General tab.
 
+==== New Feed Button
+
+Produces this modal dialog (screenshot)
+
+Select RSS Feed, HTML feed or NNTP feed as appropriate. Fill in the URL and the title (except for RSS feeds which get the title from the feed).
+
+==== New Group Button
+
+Produces this modal dialog (screenshot)
+
 === General
 
 image:Basic General.png[]
