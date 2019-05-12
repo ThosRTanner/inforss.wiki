@@ -98,7 +98,7 @@ There are two sections here, the first for the default display of a headline, an
 
 This sets the base style for all headlines on the headline bar.
 
-* Display favicons with headline - Tick to display the feeds icon (normally the sites favicon) with the headline
+* Display favicons with headline - Tick to display the feeds icon (normally the sites favicon) with the headline. If the site has no favicon then the 1st 10 characters of the feed name will be displayed in brackets instead.
 
 * Display enclosure icon with headline - Tick to display an icon indicating if the headline has a sound/video attached to it (e.g. podcasts). This icon can then 
 
