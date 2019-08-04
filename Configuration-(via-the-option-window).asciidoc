@@ -148,10 +148,21 @@ The following items control the appearance of the inforss icon
 * Flashing
 
 === Repository
-Stuff
+This is a bad use of language
+
+* Reset repository: This button resets the configuration to the initial default
+* Reset history: Clears the headline history
+* Purge history: Purges the headline history. How is this different to the above
+* Export repository in bookmark: This creates a bookmark folder called "InfoRSS Feeds" containing a live bookmark for each feed.
+* Display repository in browser: This opens the configuration file in a brower tab.
+* Import OPML file
+* Export OPML file: Exports the configuration in OPML format - not all fields get exported. DOCUMENT
+* Location: Shows the location of the configuration and headline history. Click on the button to open the containing folder.
 
 === Synchronisation
-Allows you to export or import the configuration and saved read headline information to an external server
+Allows you to export or import the configuration and saved read headline information to an external server.
+
+__Please note__ that this will (in v2.3) this will export the currently saved repository and overwrite that on import, unlike all other operations that operate only on a copy of the configuration.
 
 === Report
 Shows the current state (where known) of all feeds
