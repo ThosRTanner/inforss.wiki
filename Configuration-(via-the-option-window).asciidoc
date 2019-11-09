@@ -34,6 +34,80 @@ image:Basic Feed-Group playlist.png[]
 
 image:Basic Feed-Group Filter.png[]
 
+The filteres here are 'matching' filters. Thus headlines will be displayed if they match the specified filter, or hidden if they don't match the filter.
+
+You can define multiple filters to apply to headlines before they are displayed. The following options are available:
+
+* For groups only, you can select whether
+** Headlines are filtered using the filter rules of the original feed
+** Headlines are filtered using the groups filter rules
+** Headlines are filtered using both the feed and group filters
+
+* Whether the match for textual filters (headline, body, category) is case sensitive
+
+* Whether the headline needs to match any or all of the active filters.
+
+:imagesdir: https://github.com/ThosRTanner/inforss/blob/master/source/skin/classic
+
+You can add or remove filters from the list of filters using the image:plus.png[] or image:minus.png[] box to the right of each filter (though you can't remove a filter if it's the only one).
+
+Each filter has the following fields:
+
+* Tick box which if ticked marks the filter as active and will be used when displaying headlines.
+** Note that you have to mark a filter as active before you can edit it
+
+* Filter type - can be set to
+** Headline - filters based on text contained in the displayed headline
+** Body - filters based on text in the article
+** Category - filters based on any categories included with the headline
+** Published Date - filters based on the date the headline was published
+** Received Date - filters based on the date the headline was received
+** Read Date - filters based on the date you read the attached article
+** Headline # - filters based
+* Filter parameters. The displayed filter parameters depend on the filter type - see below for more information
+* image:plus.png[] click to add a copy of the selected filter to the end of the filter list
+* image:minus.png[] click to remove this filter from the list
+
+:imagesdir: https://raw.github.com/wiki/ThosRTanner/inforss
+
+===== Filter Parameters
+
+====== Text based (Headline, Body and Category)
+
+These allow you to match text against a specified regular expression. Originally, I suspect, you were only allowed text in the text box, for which 'Include' and 'Exclude' make rather more sense.
+
+. An dropdown allowing 'Include' or 'Exclude' to specify whether the headline should contain the specified text (actually, match the specified regular expression), or not contain the specified text (actually, not match the specified regular expression).
+. A text box into which you can enter a regular expression to match. See  http://www.regular-expressions.info/tutorial.html[here] for more about regular expressions
+
+====== Date Based (Published Date, Received Date, Read Date)
+
+These filter on how old an article is. For instance,
+
+'Published Date', 'Less than', 50, 'seconds' would pass through any articles which were published over 50 seconds ago.
+
+* Specifying the match type
+** Less than - allows through articles which are less than the specified age
+** More than - allows through articles which are more than the specified age
+** Equals - allows through articles which are equal to the specified age
+*** This means 'between the specified age and one more than the the specified units', so that if you say 'equals 4 years' it will allow through anything between 4 years old and not quite 5 years old.
+
+* Specifying the age
+** There is a pop up box allowing you to specify a period between 0 and 99 units
+** There is another popup box allowing you to specify the unit, of
+*** Seconds
+*** Minutes
+*** Hours
+*** Days
+*** Weeks
+*** Months (note: these are assumed to be 30 days)
+*** Years (note: these are assumed to be 365 days)
+
+====== Headline number
+
+The headline bar numbers all the displayable headlines (before filtering & hiding due to age and so on). You can use this to further filter the headlines by displaying only those below or above a certain number (or that specific headline).
+
+You could use this to separately control the number of headlines shown from each feed in a group.
+
 ==== Settings
 
 Note that groups don't have settings - they use each individual feeds setting
@@ -44,13 +118,19 @@ Please note that if you want to save podcasts, you must specify 'Use local histo
 
 ==== New Feed Button
 
-Produces this modal dialog (screenshot)
+Produces this modal dialog:
+
+image:New Feed.png[]
 
 Select RSS Feed, HTML feed or NNTP feed as appropriate. Fill in the URL and the title (except for RSS feeds which get the title from the feed).
 
 ==== New Group Button
 
-Produces this modal dialog (screenshot)
+Produces this modal dialog:
+
+image:New Group.png[]
+
+Enter the name of the group you want to create.
 
 === General
 
@@ -129,10 +209,17 @@ This sets the base style for all headlines on the headline bar.
 
 
 == Advanced Tab
+
 === Default values
+
+image:Advanced Default values.png[]
+
 Allows you to set the default values for a new feed, and then overwrite one or more existing feeds with the new defaults.
 
 === Main menu
+
+image:Advanced Main menu.png[]
+
 The following items control the content of the popup menu when you click on the inforss icon
 
 * Include feeds of current page
@@ -148,6 +235,9 @@ The following items control the appearance of the inforss icon
 * Flashing
 
 === Repository
+
+image:Advanced Repository.png[]
+
 This is a bad use of language
 
 * Reset repository: This button resets the configuration to the initial default
@@ -160,11 +250,17 @@ This is a bad use of language
 * Location: Shows the location of the configuration and headline history. Click on the button to open the containing folder.
 
 === Synchronisation
+
+image:Advanced Synchronisation.png[]
+
 Allows you to export or import the configuration and saved read headline information to an external server.
 
-__Please note__ that this will (in v2.3) this will export the currently saved repository and overwrite that on import, unlike all other operations that operate only on a copy of the configuration.
+__Please note__ that this will (in v2.3 and later) export the currently saved repository and overwrite that on import, unlike all other operations that operate only on a copy of the configuration.
 
 === Report
+
+image:Advanced Report.png[]
+
 Shows the current state (where known) of all feeds
 
 Show a typical line
@@ -174,6 +270,9 @@ Show a group
 What does the activity box do? Apparently it's a way of enabling/disabling the feed. Probably wrong word.
 
 === Debug
+
+image:Advanced Debug.png[]
+
 Allows some control over internal debug messages:
 
 * Display popup on screen - if enabled, then debug messages will cause a warning/error popup which has to be acknowledge. Not really advised
