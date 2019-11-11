@@ -62,7 +62,7 @@ Each filter has the following fields:
 ** Category - filters based on any categories included with the headline
 ** Published Date - filters based on the date the headline was published
 ** Received Date - filters based on the date the headline was received
-** Read Date - filters based on the date you read the attached article
+** Read Date - filters based on the date you read the attached article (unread articles always pass the filter).
 ** Headline # - filters based
 * Filter parameters. The displayed filter parameters depend on the filter type - see below for more information
 * image:plus.png[] click to add a copy of the selected filter to the end of the filter list
@@ -83,11 +83,12 @@ These allow you to match text against a specified regular expression. Originally
 
 These filter on how old an article is. For instance,
 
-'Published Date', 'Less than', 50, 'seconds' would pass through any articles which were published over 50 seconds ago.
+'Published Date', 'Less than', 50, 'seconds' would pass through any articles which were published less then 50 seconds ago.
+'Published Date', 'More than', 50, 'seconds' would pass through any articles which were published 50 or more seconds ago.
 
 * Specifying the match type
 ** Less than - allows through articles which are less than the specified age
-** More than - allows through articles which are more than the specified age
+** More than - allows through articles which are at least the specified age
 ** Equals - allows through articles which are equal to the specified age
 *** This means 'between the specified age and one more than the the specified units', so that if you say 'equals 4 years' it will allow through anything between 4 years old and not quite 5 years old.
 
