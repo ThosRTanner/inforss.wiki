@@ -22,19 +22,44 @@ You can do any of:
 ==== General
 This displays slightly differently for feeds and groups:
 
+===== Feeds
+
 image:Basic Feed-Group feed.png[]
+
+Describe fields
+
+===== Groups
 
 image:Basic Feed-Group group.png[]
 
-Groups contain a list of included feeds, which you can add/remove from the group, and also set up as playlists:
+Groups contain a list of included feeds, which you can add/remove from the group, and also set up as playlists.
+
+Describe fields
+
+The playlist on/off tag enables you to control how much time is given to the display of each feed in the group. See below for details
+
+You can add all feeds to the group or remove all feeds from the group by clicking the "check all/uncheck all" tick box. Otherwise to add or remove individual feeds, just scroll through the feed list and click the appropriate tick box.
+
+The view all/view selected radio buttons allow you to show all possible feeds or only the feeds selected for the current group. If you press view selected, then:
+
+* Up to v2.3.0.0 the unselected feeds will be blanked out but still take up screen space.
+* From v2.3.0.0, the unselected feeds will not take up screen space, but scrolling and navigation of the list using the keyboard can behave strangely.
+
+This needs some rework and there is an issue.
+
+Clearly you can't add new feeds if you have 'View Selected' set.
+
+====== Configuring playlists
 
 image:Basic Feed-Group playlist.png[]
+
+NEED TO DOCUMENT
 
 ==== Filter
 
 image:Basic Feed-Group Filter.png[]
 
-The filteres here are 'matching' filters. Thus headlines will be displayed if they match the specified filter, or hidden if they don't match the filter.
+The filters here are 'matching' filters. Thus headlines will be displayed if they match the specified filter, or hidden if they don't match the filter.
 
 You can define multiple filters to apply to headlines before they are displayed. The following options are available:
 
@@ -63,7 +88,7 @@ Each filter has the following fields:
 ** Published Date - filters based on the date the headline was published
 ** Received Date - filters based on the date the headline was received
 ** Read Date - filters based on the date you read the attached article (unread articles always pass the filter).
-** Headline # - filters based
+** Headline # - filters based on which number headline this is in the feed
 * Filter parameters. The displayed filter parameters depend on the filter type - see below for more information
 * image:plus.png[] click to add a copy of the selected filter to the end of the filter list
 * image:minus.png[] click to remove this filter from the list
@@ -121,7 +146,7 @@ Please note that if you want to save podcasts, you must specify 'Use local histo
 
 Produces this modal dialog:
 
-image:New Feed.png[]
+image:New Feed.png[width=60%]
 
 Select RSS Feed, HTML feed or NNTP feed as appropriate. Fill in the URL and the title (except for RSS feeds which get the title from the feed).
 
@@ -129,7 +154,7 @@ Select RSS Feed, HTML feed or NNTP feed as appropriate. Fill in the URL and the 
 
 Produces this modal dialog:
 
-image:New Group.png[]
+image:New Group.png[width=40%]
 
 Enter the name of the group you want to create.
 
@@ -241,14 +266,14 @@ image:Advanced Repository.png[]
 
 This is a bad use of language
 
-* Reset repository: This button resets the configuration to the initial default
+* Reset repository: This backs up the configuration to inforss_xml_inerror and resets it to the initial default in all windows.
 * Reset history: Clears the headline history
-* Purge history: Purges the headline history. How is this different to the above
+* Purge history: Purges the headline history. How is this different to the above?
 * Export repository in bookmark: This creates a bookmark folder called "InfoRSS Feeds" containing a live bookmark for each feed.
 * Display repository in browser: This opens the configuration file in a brower tab.
 * Import OPML file
 * Export OPML file: Exports the configuration in OPML format - not all fields get exported. DOCUMENT
-* Location: Shows the location of the configuration and headline history. Click on the button to open the containing folder.
+* Location: Shows the location of the configuration and headline history. Click on the button to open the containing folder (i.e. the current browser profile folder).
 
 === Synchronisation
 
