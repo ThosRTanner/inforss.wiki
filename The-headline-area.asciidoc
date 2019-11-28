@@ -6,12 +6,6 @@
 
 :imagesdir: https://github.com/ThosRTanner/inforss/blob/master/source/skin/classic
 
-Some documentation abut the headline area and what you can click
-
-As of the next version, when you resize the headline area in the status bar, it will get saved over browser restarts.
-
-Note that the state of the various buttons might or might not get saved, depending on whether headline cycling is enabled. This is confusing
-
 The headline area (aka headline bar) consists of 3 parts
 
 1. The feed icon
@@ -20,13 +14,26 @@ The headline area (aka headline bar) consists of 3 parts
 
 ## Feed icon
 
-This displays a tooltip showing the number of headlines for the current feed. If you click on it it produces a menu allowing you to select a new feed.
+This displays a tooltip showing the number of headlines for the current feed.
+
+If you click on it it produces a menu allowing you to select a new feed.
+
+If you right click on it, it will open the option window, showing the currently selected feed.
 
 ### Feed menu
 
-* drag and drop to trash
-* drag and drop to headline bar
-* hover over feed
+From top to bottom, the feed menu contains:
+
+1. A trash icon to which you can drag a feed to delete it from the configuration
+1. A list of feeds on the current page which you don't have configured, of the form 'Add
+xxx Feed (URL)'.
+** Clicking on one of these will attempt to subscribe to the feed in the same way as if you clicked on the RSS icon in the address bar or on time page.
+1. Clipboard (if it looks like a URL). Clicking on this will attempt to subscribed to the URL in the same way as above.
+1. Each configured feed, in alphabetical order. Each entry has a tooltip, which is taken from the feed description in the configuration, and the following operations can be done:
+** drag and drop the feed to the trash icon at the top of the menu to remove the feed
+** drag and drop the feed to the headline bar, if the current feed is a group. If you do, the feed will be added to the current group.
+** hover over the feed entry. If the feed is an RSS or Atom feed, after a few seconds, a submenu will pop up with the most recent 20 headlines from the feed. You can then click on the headline to bring up the page.
+** right click the feed entry. This will open the option window with the feed selected.
 
 ## Headline area
 
@@ -35,11 +42,11 @@ You can do the following on any displayed headline:
 * left click:
 ** the headline text or icon - displays the page in a tab and marks the headline as viewed
 ** the enclosure icon (image:speaker.png[] for audio or image:movie.png[] for video) - opens the enclosure in a tab
-** the image:closetab.png[] button - marks the headline as read (note that it does not mark the headline as viewed, so it will not reappear if you enable the display of viewed headlines).
+** the image:closetab.png[] button - marks the headline as banned - this means the headline will be removed from the scrolling bar, and it will not reappear if you enable the display of viewed headlines).
 
 * middle click or shift click - copies the url to the clipboard
 
-* right click or ctrl click - marks the headline as read 
+* right click or ctrl click - marks the headline as banned
 
 If you hover over a headline with a video/audio enclosure, the enclosure will be played (if enabled) along with showing the tooltip, unless you have selected to display the full article as a tooltip.
 
@@ -65,3 +72,5 @@ Some of the buttons are toggles. I've displayed both states here (though you onl
 ** image:home.png[] - open feed home page
 
 :imagesdir: https://raw.github.com/wiki/ThosRTanner/inforss
+
+Note that the state of the various buttons might or might not get saved, depending on whether headline cycling is enabled. This is confusing
