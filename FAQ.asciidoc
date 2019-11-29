@@ -22,7 +22,7 @@ By default, the first 25 characters are displayed, but this can be customized by
 Open the extension manager, select infoRSS and try to update it. Otherwise, you can subscribe to the commit feed from this site.
 
 === Is InfoRSS available in foreign languages?
-So far, InfoRSS is available in English (en-US), Swedish (sv-SE), German (de-DE), French (fr-FR), Italian (it-IT), Albanian (sq-AL), Brazilian/portuguese (pt-BR), Dutch (nl-NL), Spanish (es-ES), Japanese (ja-JP), Bulgarian (bg-BG), Danish (da-DK), Traditional Chinese (zh-TW), Simplified Chinese (zh-CN), Czech Republic (cs-CZ), Polish (pl-PL), Russian (ru-RU), Slovenian (sl-SL), finnish (fi-FI), Hungarian (hg-HG). If you want to have it in your language, just follow the instructions in the link:../Translations[Translations] page. 
+So far, InfoRSS is available in English (en-US), Swedish (sv-SE), German (de-DE), French (fr-FR), Italian (it-IT), Albanian (sq-AL), Brazilian/portuguese (pt-BR), Dutch (nl-NL), Spanish (es-ES), Japanese (ja-JP), Bulgarian (bg-BG), Danish (da-DK), Traditional Chinese (zh-TW), Simplified Chinese (zh-CN), Czech Republic (cs-CZ), Polish (pl-PL), Russian (ru-RU), Slovenian (sl-SL), finnish (fi-FI), Hungarian (hg-HG). If you want to have it in your language, just follow the instructions in the link:../Translations[Translations] page.
 
 === If I open several windows in the browser, are they synchronized?
 Yes, when you open a new window in the browser, the known headlines from the main window are transferred in the new window. That is to say that viewed or banned headlines in the main window are considered as "viewed" or "banned" in the new window. When you click on an headline in one window, all window are synchronized and the headline bar is refreshed. When an headline is banned in one window, all open window are synchronized.
@@ -106,18 +106,7 @@ Yes, open the menu with all the feed, and drag and drop a feed onto the headline
 You have filters at the feed and at the group level and both can be combined. You can have as many filter as you want per feed and group. To add filter, open the option dialogue and go to the "feed/group" tab or right-click (crtl-click on mac) on the feed in the menu and select the "filter" tab. To add a filter click on the "+" button. To remove a filter, click on the "-" button in front of the filter. A filter can be active or inactive (see the checkbox in front of each filter).
 
 === How can I fetch news from an HTML page?
-Open the Option Dialogue and create a "new html feed". Type the url of the HTML page and give a name to the new feed. Then click on the "Parse HTML" button to set param for the HTML parser. You'd better know what a Reg Exp !. For the "headline", "article", ... at the bottom, you must type $1 or $2, ... depending on the position of the "()" in the Reg Exp above. You can add more info with the $#; ie. "http://www.site.com/$1". To train, you can create a html feed, and set it as:
-
-```
-url: http://www.rsscache.com/Section/Stats/more/767.aspx
-reg exp: <tr>[^']*'([^']*)[^>]*>([^<]*)</a>[^<]*</b>[^<]*</td>[^<]*</tr>[^<]*<tr>[^<]*<td>[^<]*<small>([^<]*)</small>[^<]*</td>[^<]*</tr>[^<]*<tr>[^<]*<td>([^<]*)
-headline : $2
-article : $4
-published date : $3
-link : $1
-```
-
-Then, click on the "Test" button to test your Reg Exp. You can limit the parsing process to a portion of the html code with the "start" and "end" field (also Reg Exp). If you want to be helped when building your Reg Exp, locate and select the HTML code in the "source" tab, then click on the "Build" button. It will propose a good start for your Reg Exp.
+Open the Option Dialogue and create a "new html feed". Type the url of the HTML page and give a name to the new feed. Click OK. This will then up a window that allows you to configure the HTML parsing. You definitely need to know what Regular Expressions are for this. See https://github.com/ThosRTanner/inforss/wiki/Creatomg-an-HTML-feed[here] for more information.
 
 === Some feeds have a podcast feature, can I listen to (or watch) them?
 Yes. If you move the mouse over the headline bar, the tooltip will open a mini browser and you will be able to see or hear the podcast. An appropriate plugin must be installed - quicktime, or other...
@@ -148,9 +137,9 @@ Sometimes, there are some trouble with the current profile; try to create a bran
 This means that something went wrong when reading the repository. The best thing to do is to go to the option dialogue, turn on all debug settings, restart, note all error popups and contact the author; It could be very useful to locate the inforss.xml file in your profile and send it to the author. You can also delete the inforss.xml file and restart.
 
 === The extension slows down my browser, what can I do?
-The two main reasons are 
+The two main reasons are
 
-. scrolling eats a lot of CPU, especially at high scolling speed. Your can turn the scrolling off. 
+. scrolling eats a lot of CPU, especially at high scolling speed. Your can turn the scrolling off.
 . the refresh time. If you have a lot of different feeds to monitor, all active at the same time (in a group), and all with a little refresh time, it could also eat the CPU when refreshing. Try to adjust the refresh time to a proper value. By default this value is set to 2 min. Try to avoid having all your feeds set to the same value.
 
 === I have set the tooltip on the headline with the "full article" option. When I move the mouse over an headline I see a mini browser, but why can't I scroll the displayed page?

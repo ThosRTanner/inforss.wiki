@@ -1,6 +1,6 @@
 You can set up inforss to generate a headline feed from an HTML page. When you do this, inforss will load the HTML page up at the specified frequency, and parse it with the regexes you supply to create headlines.
 
-A note: Please read the documentation on javascript regexes - it's both important, and helpful. It is also helpful to remember that this: `[\s\S]*?` is a really useful snippet for matching an arbitrary string of characters *including* newlines
+A note: Please read the documentation on javascript regexes http://www.regular-expressions.info/tutorial.html[here] - it's both important, and helpful. It is also helpful to remember that this: `[\s\S]*?` is a really useful snippet for matching an arbitrary string of characters *including* newlines
 
 When you go to an HTML feed in the options screen, you'll notice an 'HTML parser' button. Click this to pop up the (modal) dialogue that allows you to configure the feed.
 
@@ -12,7 +12,7 @@ This has the following boxes:
 
 **Get Html**: Press to refetch the HTML data (if you've over edited it or want to select a manual encoding)
 
-**Source / HTML / Result**: 
+**Source / HTML / Result**:
 
 1. The 'Source' tab shows the source of the HTML page, which can be edited though given the size of the box, you'd do better to copy paste it into a text editor.
 1. The HTML tab renders the page you are using as a feed.
@@ -22,13 +22,11 @@ This has the following boxes:
 
 [Test] - Runs your regular expression again the page, and switches to the Result tab to show the results
 
-[Build] - Select a part of the page in the text box, and click build. This will attempt to produce a regular expression to produce headlines.
+[Build] - Select a part of the page in the text box, and click build. This will attempt to produce a regular expression to produce headlines. This may be of some use when starting.
 
-note: explain what the match expressions are.
+Your regular expression is matched repeatedly through the HTML to generate all the headlines it can.
 
-Your regular expression is matched repeatedly through the HTML to generate all the headlines it can. 
-
-The following boxes allow you to determine the components of the headline. You may use text and $1-$9 to specify matches from the regex or $# to indicate the headline number.
+The following boxes allow you to determine the components of the headline. You may use text and $1-$9 to specify the matches from the regular expression (in more or less the same way as numbered back references), or $# to indicate the headline number.
 
 **Headline**: what gets displayed in the headline bar
 
@@ -46,3 +44,16 @@ The following boxes allow you to determine the components of the headline. You m
 
 **Direction**: If set to ascending, headlines will be remembered (and scrolled onto the headline bar) in the order in which they appeared on the page. If descending, then they will be added in reverse order.
 
+# Worked example
+
+Create a new HTML feed with this url:  http://www.chinanews.com
+
+Enter the following fields into the screen:
+
+    reg exp: <h1>\s*<a href='//([^']*?/([0-9]*)/([0-9][0-9]-[0-9][0-9])/[0-9]*?\.shtml)'>([^<]*?)\</a\>\s*</h1>
+    headline : $4
+    published date : $2-$3
+    link : http://$1
+
+
+Then click on the "Test" button/ You should see a selection of headlines.
