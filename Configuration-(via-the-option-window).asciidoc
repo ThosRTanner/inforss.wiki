@@ -17,6 +17,12 @@ You can do any of:
 
 :imagesdir: https://raw.github.com/wiki/ThosRTanner/inforss
 
+Note that there are always OK, Apply and Camcel buttons displayed.
+
+* OK backs up the current configuration, updates the master configuration from the screen and, closes the options window
+* Apply does the same as OK but leaves the option window open
+* Cancel closes the option window without updating the configuration
+
 == Basic Tab
 === Feed/Group
 ==== General
@@ -242,23 +248,25 @@ image:Advanced Default values.png[]
 
 Allows you to set the default values for a new feed, and then overwrite one or more existing feeds with the new defaults.
 
+DOCUMENT
+
 === Main menu
 
 image:Advanced Main menu.png[]
 
 The following items control the content of the popup menu when you click on the inforss icon
 
-* Include feeds of current page
-* Include feeds from bookmarks
-* Include clipboard content
-* Sorted titles
-* Include feed associated to a group
-* Display all headlines in submenu
+* Include feeds of current page - if there are any feeds in the current page (which means the RSS icon appears on the address bar), then an entry will appear in the main menu for each feed which you don't have allowing you to add that feed to inforss
+* Include feeds from bookmarks - similarly to the above for any live bookmarks you have.
+* Include clipboard content - will add an entry as above if the current clipboard text looks like a URL.
+* Sorted titles - sorts the feeds in the main menu by name (ascending or descending), or not at all (which is probably by order of creation)
+* Include feed associated to a group - If you have this set to off, feeds which are in a group will not appear in the menu, only groups and feeds which are not in groups. If you have it on, all feeds are displayed.
+* Display all headlines in submenu - if this is on, then a submenu will be displayed for html, atom and rss feeds. Hover the mouse over the feed entry for about 5 seconds for the submenu to be populated with the latest 25 headlines.
 
 The following items control the appearance of the inforss icon
 
-* Synchronise
-* Flashing
+* Synchronise - DOCUMENT
+* Flashing- DOCUMENT
 
 === Repository
 
@@ -266,7 +274,9 @@ image:Advanced Repository.png[]
 
 This is a bad use of language
 
-* Reset repository: This backs up the configuration to inforss_xml_inerror and resets it to the initial default in all windows.
+* Reset repository:
+** Prior to version 2.3.0.0, this backs up the configuration to inforss_xml_inerror and resets it to the initial default in all windows.
+** After version 2.3.0.0, this resets the configuration you are editting to the default
 * Reset history: Clears the headline history
 * Purge history: Purges the headline history. How is this different to the above?
 * Export repository in bookmark: This creates a bookmark folder called "InfoRSS Feeds" containing a live bookmark for each feed.
@@ -282,6 +292,7 @@ image:Advanced Synchronisation.png[]
 Allows you to export or import the configuration and saved read headline information to an external server.
 
 __Please note__ that this will (in v2.3 and later) export the currently saved repository and overwrite that on import, unlike all other operations that operate only on a copy of the configuration.
+__This is probably wrong__
 
 === Report
 
