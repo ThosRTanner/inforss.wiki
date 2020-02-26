@@ -248,6 +248,8 @@ image:Advanced Default values.png[]
 
 Allows you to set the default values for a new feed, and then overwrite one or more existing feeds with the new defaults.
 
+Note: If you apply changes to the current feed and it's a group, you'll be prompted about whether you want the changes applied to all feeds in the group. If you apply changes to selected feeds, you will not get this prompt.
+
 DOCUMENT
 
 === Main menu
@@ -278,10 +280,10 @@ This is a bad use of language
 ** Prior to version 2.3.0.0, this backs up the configuration to inforss_xml_inerror and resets it to the initial default in all windows.
 ** After version 2.3.0.0, this resets the configuration you are editting to the default
 * Reset history: Clears the headline history
-* Purge history: Purges the headline history. How is this different to the above?
+* Purge history: Purges the headline history. DOCUMENT How is this different to the above?
 * Export repository in bookmark: This creates a bookmark folder called "InfoRSS Feeds" containing a live bookmark for each feed.
 * Display repository in browser: This opens the configuration file in a brower tab.
-* Import OPML file
+* Import OPML file: DOCUMENT
 * Export OPML file: Exports the configuration in OPML format - not all fields get exported. DOCUMENT
 * Location: Shows the location of the configuration and headline history. Click on the button to open the containing folder (i.e. the current browser profile folder).
 
@@ -291,8 +293,9 @@ image:Advanced Synchronisation.png[]
 
 Allows you to export or import the configuration and saved read headline information to an external server.
 
-__Please note__ that this will (in v2.3 and later) export the currently saved repository and overwrite that on import, unlike all other operations that operate only on a copy of the configuration.
-__This is probably wrong__
+__Please note__ that this will (in v2.3 and later) export the currently saved repository and overwrite that on import, unlike all other operations that operate only on the currently editted copy of the configuration.
+
+__ This might be wrong. TBD __
 
 === Report
 
