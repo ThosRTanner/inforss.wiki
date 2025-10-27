@@ -32,7 +32,7 @@ This displays slightly differently for feeds and groups:
 
 image:Basic Feed-Group feed.png[]
 
-Describe fields
+TODO: Describe fields
 
 ===== Groups
 
@@ -59,7 +59,7 @@ Clearly you can't add new feeds if you have 'View Selected' set.
 
 image:Basic Feed-Group playlist.png[]
 
-NEED TO DOCUMENT
+TODO: NEED TO DOCUMENT
 
 ==== Filter
 
@@ -147,6 +147,14 @@ Note that groups don't have settings - they use each individual feeds setting
 image:Basic Feed-Group Settings.png[]
 
 Please note that if you want to save podcasts, you must specify 'Use local history' in the General tab.
+
+* # of news: number of news items to display in the headline area.
+* # of char/news: number of characters of the headline to display.
+* # Refresh time: Amount of time in minutes between refreshes. Can be set from 1 minute to 120 minutes, or daily. Less than hourly might be considered unduly aggressive by the provider...
+* Purge local history after (in days)
+* Use enclosure in tooltip (was called 'Play podcast' until v2.4.0.0). If this is set and the newsfeed provides an enclosure, then when you hover the mouse, the enclosure will be displayed in the tooltip, along with the headline or description (see the General tab below). If the enclosure is audio or video, it will be played.
+* Use application's history data
+* Save podcast on hard drive
 
 ==== New Feed Button
 

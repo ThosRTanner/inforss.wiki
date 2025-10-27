@@ -41,14 +41,14 @@ You can do the following on any displayed headline:
 
 * left click:
 ** the headline text or icon - displays the page in a tab and marks the headline as viewed
-** the enclosure icon (image:speaker.png[] for audio or image:movie.png[] for video) - opens the enclosure in a tab
+** the enclosure icon (image:image.png[] for a picture, image:speaker.png[] for audio or image:movie.png[] for video) - opens the enclosure in a tab
 ** the image:closetab.png[] button - marks the headline as banned - this means the headline will be removed from the scrolling bar, and it will not reappear if you enable the display of viewed headlines).
 
 * middle click or shift click - copies the url to the clipboard
 
 * right click or ctrl click - marks the headline as banned
 
-If you hover over a headline with a video/audio enclosure, the enclosure will be played (if enabled) along with showing the tooltip, unless you have selected to display the full article as a tooltip.
+If you hover over a headline with an enclosure, and have enabled using enclosures in tooltips, the enclosure will be displayed (and played if appropriate) if enabled, along with showing the tooltip (unless you have selected to display the full article or the headline info as a tooltip).
 
 ## Buttons
 
