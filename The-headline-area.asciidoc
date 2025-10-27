@@ -42,7 +42,7 @@ You can do the following on any displayed headline:
 * left click:
 ** the headline text or icon - displays the page in a tab and marks the headline as viewed
 ** the enclosure icon (image:image.png[] for a picture, image:speaker.png[] for audio or image:movie.png[] for video) - opens the enclosure in a tab
-** the image:closetab.png[] button - marks the headline as banned - this means the headline will be removed from the scrolling bar, and it will not reappear if you enable the display of viewed headlines).
+** the ban icon (image:closetab.png[]) - marks the headline as banned - this means the headline will be removed from the scrolling bar, and it will not reappear if you enable the display of viewed headlines).
 
 * middle click or shift click - copies the url to the clipboard
 
@@ -56,21 +56,22 @@ You may configure which of these appear from the Basic/Headlines area of the opt
 
 Some of the buttons are toggles. I've displayed both states here (though you only see the 1st in the option screen). On the headline bar, press the toggle to switch state. Unhelpfully, some of these toggles indicate the intended state, some indicate the current state, and the tooltips don't help much currently.
 
-** image:closetab.png[] - Marks all headlines as read
-** image:arrow-lft-hov.gif[] - go to the previous feed
-** image:pausing.png[]  / image:pause.png[] - pause/resume scrolling
-** image:arrow-rit-hov.gif[] - go to the next feed
-** image:eye.png[] - view all headlines in the current feed
-** image:refresh.png[] - manual refresh. Causes the next fetch  of the feed (or any feeds in group) to not use the browser cache to fetch the html
-** image:hideold.png[] / image:nohideold.png[] - hide/view "old" headlines
-** image:hideviewed.png[] / image:nohideviewed.png[] - hide/view viewed headlines
-** image:shuffle.png[] / image:noshuffle.png[] - shuffle feeds when cycling (otherwise sequential)
+** image:closetab.png[] - Marks all displayed headlines as read. Yes, this is the same icon as the 'Ban' icon above. It doesn't behave the same though.
+** image:arrow-lft-hov.gif[] - Go to the previous feed
+** image:pausing.png[]  / image:pause.png[] - Pause/resume scrolling
+** image:arrow-rit-hov.gif[] - Go to the next feed
+** image:eye.png[] - View (i.e. open in new tab) all displayed headlines in the current feed
+** image:refresh.png[] - Manual refresh. Causes the next fetch  of the feed (or any feeds in group) to not use the browser cache to fetch the html
+** image:hideold.png[] / image:nohideold.png[] - Hide/view "old" headlines
+** image:hideviewed.png[] / image:nohideviewed.png[] - Hide/view viewed headlines
+** image:shuffle.png[] / image:noshuffle.png[] - Shuffle feeds when cycling (otherwise sequential)
 ** image:rtl.png[] / image:ltr.png[] - Current scrolling direction. Click to change
 ** image:scrolling.png[] / image:noscrolling.png[] - Disable / enable scrolling
-** image:synchronize.png[] - This causes the feeds to be synchronised between all the windows you have open (at least in theory. Currently does nothing and will be removed in the next release).
 ** image:filter.png[] / image:nofilter.png[] - Quick filter enabled / disabled. When you click this button, you will get a popup to setup and enable/disable the filter.
-** image:home.png[] - open feed home page
+** image:home.png[] - Open feed home page (note this does nothing if the current feed is a group)
 
 :imagesdir: https://raw.github.com/wiki/ThosRTanner/inforss
 
 Note that the state of the various buttons might or might not get saved, depending on whether headline cycling is enabled. This is confusing
+
+Note that the 'View' (image:eye.png[]) and 'Mark as read' (image:closetab.png[]) buttons only act on the headlines that have been fetched, which is controlled by the Basic=>Feed/Group=>Settings=># news setting. This, if the feed has this set to, say, 3, then only 3 headlines will be displayed in the headline bar at a time, and that's all that will be affected by these buttons, even if there are say 8 new headlines to process on the feed. This can be especially noticeable when subscribing to new feeds.
